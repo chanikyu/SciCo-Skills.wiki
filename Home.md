@@ -1,22 +1,35 @@
-# 🧪 SciCo-Skills
+<div align="center">
 
-A collection of **Claude Code skills** for scientific research & publication —
-**code-rendered, exact, honest** outputs (diversity, statistics, figures). Describe your
-data in natural language and Claude runs the right skill.
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/logo.png" width="150" alt="SciCo-Skills logo"/>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/hero_gallery.png" width="88%" alt="Journal-style figures"/>
+# SciCo-Skills
+
+### A collection of **Claude Code skills** for scientific research & publication.
+
+<p>
+  <img src="https://img.shields.io/badge/Claude%20Code-Skills-8A2BE2?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code Skills">
+  <img src="https://img.shields.io/badge/version-1.2.0-1f77b4?style=for-the-badge" alt="version">
+  <img src="https://img.shields.io/badge/license-MIT-2ca02c?style=for-the-badge" alt="MIT">
+  <img src="https://img.shields.io/badge/python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python">
+  <a href="https://github.com/chanikyu/SciCo-Skills"><img src="https://img.shields.io/badge/repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
 </p>
 
-## Skills
+Describe your data in natural language and Claude runs the right skill —
+**code-rendered, exact, honest** science outputs (diversity, statistics, figures).
+
+</div>
+
+---
+
+## 📦 Skills
 
 | Skill | What it does |
 |---|---|
-| 🧬 [amplicon-analysis](amplicon-analysis) | 16S/ITS microbiome pipeline — preprocess → alpha & beta diversity (PCoA, PERMANOVA) → differential abundance, with journal figures. |
-| 📊 [scientific-data-viz](scientific-data-viz) | Publication-quality journal figures from real data — code-rendered, exact values, 20 palettes, statistics incl. PERMANOVA. |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz) | BioRender-style concept-figure image prompts, with optional Google Nano Banana (Gemini) rendering. |
+| 🧬 [amplicon-analysis](amplicon-analysis) | 16S/ITS microbiome pipeline — preprocess → **alpha** & **beta** diversity (distance, PCoA, PERMANOVA) → **differential abundance** — with journal figures. Powered by scikit-bio; reuses `scientific-data-viz` for the figures. |
+| 📊 [scientific-data-viz](scientific-data-viz) | Publication-quality journal figures from real data — code-rendered so every value is exact. 20 palettes, legends outside, optional statistics (t / ANOVA / Mann–Whitney / Kruskal / correlation / log-rank / **PERMANOVA**), structured `images/` + `script/` output. |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz) | BioRender-style **concept-figure image prompts** (workflow / mechanism / comparison), with optional direct rendering via Google **Nano Banana** (Gemini image API). |
 
-## Quick start
+## 🚀 Quick start
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
@@ -25,13 +38,12 @@ data in natural language and Claude runs the right skill.
 
 Full setup on the [Installation](Installation) page.
 
-## Documentation
+## 🔬 Design philosophy
 
-- [Installation](Installation)
-- [amplicon-analysis](amplicon-analysis)
-- [scientific-data-viz](scientific-data-viz)
-- [scientific-workflow-viz](scientific-workflow-viz)
-- [Design philosophy](Design-philosophy)
+- **Exact, not approximate** — data figures are code-rendered; values are never fabricated.
+- **Honest statistics** — the test used is named in full; corrections applied; nothing invented.
+- **Reproducible** — every run emits the script and editable vector outputs.
+- **Composable** — skills reuse each other (amplicon-analysis renders through scientific-data-viz).
 
 ---
 
