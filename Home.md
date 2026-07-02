@@ -1,11 +1,11 @@
-# 🧪 sci-co-skills
+# 🧪 SciCo-Skills
 
 A collection of **Claude Code skills** for scientific research & publication —
 **code-rendered, exact, honest** outputs (diversity, statistics, figures). Describe your
 data in natural language and Claude runs the right skill.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/chanikyu/sci-co-skills/main/assets/hero_gallery.png" width="88%" alt="Journal-style figures"/>
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/hero_gallery.png" width="88%" alt="Journal-style figures"/>
 </p>
 
 ## Skills
@@ -19,8 +19,8 @@ data in natural language and Claude runs the right skill.
 ## Quick start
 
 ```
-/plugin marketplace add chanikyu/sci-co-skills
-/plugin install sci-co-skills
+/plugin marketplace add chanikyu/SciCo-Skills
+/plugin install SciCo-Skills
 ```
 
 Full setup on the [Installation](Installation) page.
@@ -35,5 +35,5 @@ Full setup on the [Installation](Installation) page.
 
 ---
 
-Repository: [github.com/chanikyu/sci-co-skills](https://github.com/chanikyu/sci-co-skills) ·
+Repository: [github.com/chanikyu/SciCo-Skills](https://github.com/chanikyu/SciCo-Skills) ·
 README available in English / 한국어 / 日本語 / 中文 / Español · MIT licensed.

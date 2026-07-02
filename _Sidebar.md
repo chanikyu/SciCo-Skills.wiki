@@ -1,4 +1,4 @@
-### [🧪 sci-co-skills](Home)
+### [🧪 SciCo-Skills](Home)
 
 - [Home](Home)
 - [Installation](Installation)
@@ -10,4 +10,4 @@
 
 **About**
 - [🔬 Design philosophy](Design-philosophy)
-- [Repository ↗](https://github.com/chanikyu/sci-co-skills)
+- [Repository ↗](https://github.com/chanikyu/SciCo-Skills)

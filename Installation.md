@@ -3,8 +3,8 @@
 ## 1. Add the plugin to Claude Code
 
 ```
-/plugin marketplace add chanikyu/sci-co-skills
-/plugin install sci-co-skills
+/plugin marketplace add chanikyu/SciCo-Skills
+/plugin install SciCo-Skills
 ```
 
 Then just describe your data or figure — Claude loads the matching skill.

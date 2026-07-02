@@ -5,8 +5,8 @@ Not an AI image generator — it writes `matplotlib` code that renders your **ex
 then exports an editable vector PDF plus a reproducible script.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/chanikyu/sci-co-skills/main/assets/plot_catalogue.png" width="82%" alt="Plot catalogue"/>
-<img src="https://raw.githubusercontent.com/chanikyu/sci-co-skills/main/assets/palettes.png" width="66%" alt="Palettes"/>
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/plot_catalogue.png" width="82%" alt="Plot catalogue"/>
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/palettes.png" width="66%" alt="Palettes"/>
 </p>
 
 ## Features
