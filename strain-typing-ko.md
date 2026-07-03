@@ -23,6 +23,17 @@ SciCo 스킬과 동일한 설계: conda로 관리되는 도구, 구조화된 출
 | **혈청형 분석**(선택) | SISTR / ECTyper | 생물종 특이적(Salmonella / E. coli / …) |
 | **cgMLST**(선택) | chewBBACA | 사용자가 제공하는 스킴 필요; 정밀한 역학 타이핑 |
 
+## 예시 출력
+
+12개 분리주(시뮬레이션 데모 데이터)의 타이핑 예시 — **A** MLST 7개 좌위 대립유전자
+프로파일 → 시퀀스 타입(ST) 판정(동일한 프로파일은 같은 ST로 묶이고, 단일 좌위 변이를
+표시), **B** cgMLST 대립유전자 거리 기반 클러스터링으로 집단발생 클레이드(outbreak clade)를
+구분. [scientific-data-viz](scientific-data-viz-ko)에 의해 코드로 렌더링됨.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
+</p>
+
 ## ⚠️ 참고
 
 - 혈청형 분석은 **생물종 특이적**입니다 — 일치하는 도구만 실행되며, 스킬이 어느 것인지 알려줍니다.

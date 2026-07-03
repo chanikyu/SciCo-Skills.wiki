@@ -27,6 +27,17 @@
 
 배치 실행 시 데이터베이스별로 게놈 전반의 abricate **존재/부재 요약**을 얻습니다.
 
+## 예시 출력
+
+12개 분리주(시뮬레이션 데모 데이터)의 예시 화면 — **A** 저항체(resistome): AMR 유전자의
+존재/부재를 항생제 계열(antibiotic class)별로 묶고 색으로 표시; **B** 병독성 인자와 플라스미드
+레플리콘. 음영 = 해당 히트의 동일성(%). [scientific-data-viz](scientific-data-viz-ko)에 의해
+코드로 렌더링됨.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
+</p>
+
 ## ⚠️ 참고
 
 - 유전자 히트는 **임상 표현형이 아니라 유전형을 예측**합니다 — 리포트에 그렇게 명시됩니다.

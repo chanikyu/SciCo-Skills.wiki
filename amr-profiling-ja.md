@@ -27,6 +27,14 @@
 
 バッチ実行では、データベースごとにゲノム横断の abricate **有無サマリー**が得られます。
 
+## 出力例
+
+12 分離株の画面例（シミュレーションのデモデータ）— **A** レジストーム: 抗菌薬クラスごとにグループ化・色分けした AMR 遺伝子の有無、**B** 病原性因子とプラスミドレプリコン。濃淡＝ヒットの同一性（% identity）。[scientific-data-viz](scientific-data-viz-ja) によって正確にコード描画。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
+</p>
+
 ## ⚠️ 注意
 
 - 遺伝子ヒットは**遺伝子型を予測するものであり、臨床的表現型ではありません** — レポートにその旨を記載します。

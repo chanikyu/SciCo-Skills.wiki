@@ -27,6 +27,16 @@ output + logs, honest calls.
 
 Batch runs get an abricate **presence/absence summary** across genomes per database.
 
+## Example output
+
+Example screen of 12 isolates (**simulated demo data**) — **A** resistome: AMR gene presence/absence
+grouped and colored by antibiotic class; **B** virulence factors and plasmid replicons. Shade = %
+identity of the hit. Code-rendered by [scientific-data-viz](scientific-data-viz).
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
+</p>
+
 ## ⚠️ Notes
 
 - A gene hit predicts **genotype, not clinical phenotype** — the report says so.

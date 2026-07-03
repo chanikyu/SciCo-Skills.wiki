@@ -20,6 +20,14 @@
 | **血清型分型**（可选） | SISTR / ECTyper | 特定于物种（Salmonella / E. coli / …） |
 | **cgMLST**（可选） | chewBBACA | 需用户自备方案；精确的流行病学分型 |
 
+## 输出示例
+
+对 12 株分离株的分型示例（模拟演示数据）—— **A** MLST 7 位点等位基因谱 → 序列型（ST）判定（相同的谱归为同一 ST；显示单位点变异体），**B** cgMLST 等位基因距离聚类为暴发进化分支。由 [scientific-data-viz](scientific-data-viz-zh) 用代码渲染。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
+</p>
+
 ## ⚠️ 注意事项
 
 - 血清型分型**特定于物种** —— 只会运行匹配的工具，且技能会说明用的是哪个。

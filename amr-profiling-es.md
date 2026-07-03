@@ -27,6 +27,14 @@ estructurada + registros, llamadas honestas.
 
 Las ejecuciones por lotes obtienen un **resumen de presencia/ausencia** de abricate entre genomas por base de datos.
 
+## Ejemplo de salida
+
+Pantalla de ejemplo de 12 aislados (datos de demostración simulados) — **A** resistoma: presencia/ausencia de genes de AMR agrupados y coloreados por clase de antibiótico; **B** factores de virulencia y replicones de plásmidos. El sombreado = % de identidad del acierto. Renderizado por código por [scientific-data-viz](scientific-data-viz-es).
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
+</p>
+
 ## ⚠️ Notas
 
 - Un acierto de gen predice el **genotipo, no el fenotipo clínico** — el informe lo indica.

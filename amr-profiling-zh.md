@@ -23,6 +23,14 @@
 
 批处理会得到一份跨基因组、按数据库的 abricate **存在/缺失汇总表**。
 
+## 输出示例
+
+对 12 株分离株的示例界面（模拟演示数据）—— **A** 抗性组：AMR 基因的存在/缺失，按抗生素类别分组并着色；**B** 毒力因子与质粒复制子。深浅 = 命中的一致性（% identity）。由 [scientific-data-viz](scientific-data-viz-zh) 用代码渲染。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
+</p>
+
 ## ⚠️ 注意事项
 
 - 一次基因命中预测的是**基因型，而非临床表型** —— 报告会如实说明。

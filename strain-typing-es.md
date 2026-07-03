@@ -23,6 +23,14 @@ que las otras habilidades de SciCo: herramientas gestionadas por conda, salida e
 | **Serotipado** (opcional) | SISTR / ECTyper | específico del organismo (Salmonella / E. coli / …) |
 | **cgMLST** (opcional) | chewBBACA | necesita un esquema proporcionado por el usuario; tipificación epidemiológica precisa |
 
+## Ejemplo de salida
+
+Tipificación de ejemplo de 12 aislados (datos de demostración simulados) — **A** perfiles de alelos MLST de 7 loci → asignación del tipo de secuencia (ST) (los perfiles idénticos se agrupan en STs; se muestran las variantes de un solo locus), **B** agrupamiento por distancia alélica de cgMLST en clados de brote. Renderizado por código por [scientific-data-viz](scientific-data-viz-es).
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
+</p>
+
 ## ⚠️ Notas
 
 - El serotipado es **específico del organismo** — solo se ejecuta la herramienta correspondiente, y la habilidad dice cuál.

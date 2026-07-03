@@ -23,6 +23,14 @@
 | **血清型別（serotyping）**（オプション） | SISTR / ECTyper | 生物種固有（Salmonella / E. coli / …） |
 | **cgMLST**（オプション） | chewBBACA | ユーザー提供のスキームが必要。精密な疫学タイピング |
 
+## 出力例
+
+12 分離株のタイピング例（シミュレーションのデモデータ）— **A** MLST 7 遺伝子座のアレルプロファイル → シーケンスタイプ（ST）判定（同一プロファイルは同じ ST にまとまり、単一遺伝子座変異体を表示）、**B** cgMLST のアレル距離によるアウトブレイククレードへのクラスタリング。[scientific-data-viz](scientific-data-viz-ja) によって正確にコード描画。
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
+</p>
+
 ## ⚠️ 注意
 
 - 血清型別は**生物種固有** — 一致するツールのみが実行され、スキルがどれかを明示します。
