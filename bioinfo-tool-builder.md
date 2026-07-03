@@ -1,5 +1,7 @@
 # 🛠️ bioinfo-tool-builder
 
+🌐 **English** · [한국어](bioinfo-tool-builder-ko) · [日本語](bioinfo-tool-builder-ja) · [中文](bioinfo-tool-builder-zh) · [Español](bioinfo-tool-builder-es)
+
 Turn a **research goal into a validated, low-friction bioinformatics tool** — mostly autonomously.
 It drives research → gap analysis → algorithm design → feasibility proof → scale-up → **honest
 benchmark**, using **deep parallel-subagent** analysis of papers and existing tools, **conda-isolated**

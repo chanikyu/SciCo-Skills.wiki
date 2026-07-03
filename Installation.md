@@ -1,5 +1,7 @@
 # Installation
 
+🌐 **English** · [한국어](Installation-ko) · [日本語](Installation-ja) · [中文](Installation-zh) · [Español](Installation-es)
+
 ## 1. Add the plugin to Claude Code
 
 ```

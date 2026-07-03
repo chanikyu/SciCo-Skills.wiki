@@ -1,5 +1,7 @@
 # 🧫 scientific-workflow-viz
 
+🌐 **English** · [한국어](scientific-workflow-viz-ko) · [日本語](scientific-workflow-viz-ja) · [中文](scientific-workflow-viz-zh) · [Español](scientific-workflow-viz-es)
+
 Produce a **ready-to-paste image prompt** for a high-quality, **BioRender-style** scientific
 figure — a workflow, pipeline, mechanism, comparison, timeline, or multi-panel infographic.
 The primary output is a TEXT PROMPT (paste into FigureLabs / BioRender AI / any AI image

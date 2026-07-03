@@ -1,5 +1,7 @@
 # 🏷️ strain-typing
 
+🌐 **English** · [한국어](strain-typing-ko) · [日本語](strain-typing-ja) · [中文](strain-typing-zh) · [Español](strain-typing-es)
+
 Type one or more **assembled bacterial genomes** — **MLST** sequence type, and optionally
 **serotyping** and **cgMLST**. Input is a contigs FASTA or a folder of them (batch). Same design
 as the other SciCo skills: conda-managed tools, structured output + logs, honest calls.

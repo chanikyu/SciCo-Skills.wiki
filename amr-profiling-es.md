@@ -1,0 +1,43 @@
+# 🛡️ amr-profiling
+
+[English](amr-profiling) · [한국어](amr-profiling-ko) · [日本語](amr-profiling-ja) · [中文](amr-profiling-zh) · 🌐 **Español**
+
+Rastrea uno o más **genomas bacterianos ensamblados** en busca de **genes de AMR, factores de virulencia y
+replicones de plásmidos** — mediante **AMRFinderPlus** y **abricate**. La entrada es un FASTA de contigs o una
+carpeta con ellos (por lotes). Mismo diseño que las otras habilidades de SciCo: herramientas gestionadas por conda, salida
+estructurada + registros, llamadas honestas.
+
+> La entrada es un **ensamblaje** — ¿solo tienes lecturas? Ensambla primero con
+> [genome-analysis](genome-analysis-es), luego rastrea.
+
+## 🤖 Úsalo en Claude
+
+> *"Rastrea estos ensamblajes en busca de AMR, virulencia y plásmidos."*
+>
+> *"amr-profiling en este genoma — AMRFinderPlus con --organism Escherichia"*
+
+## Qué ejecuta
+
+| Objetivo | Herramienta | Base de datos |
+|---|---|---|
+| **AMR** (primaria) | AMRFinderPlus | NCBI AMR (`amrfinder -u` / `--amrfinder-db`) |
+| **AMR** (secundaria) | abricate | CARD / ResFinder (incluidas) |
+| **Virulencia** | abricate | VFDB (incluida) |
+| **Replicones de plásmidos** | abricate | PlasmidFinder (incluida) |
+
+Las ejecuciones por lotes obtienen un **resumen de presencia/ausencia** de abricate entre genomas por base de datos.
+
+## ⚠️ Notas
+
+- Un acierto de gen predice el **genotipo, no el fenotipo clínico** — el informe lo indica.
+- La base de datos + versión y los umbrales de identidad/cobertura siempre se informan.
+- AMRFinderPlus necesita su DB (`amrfinder -u`, o `--amrfinder-db`); ausente → se omite con una nota.
+
+## Entorno
+
+Un entorno conda, **`scico-amr`** (`ncbi-amrfinderplus`, `abricate`) — creado en el primer uso (pregunta
+primero). Consulta [Instalación](Installation-es).
+
+---
+
+[← Inicio](Home-es)

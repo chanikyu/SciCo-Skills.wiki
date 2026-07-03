@@ -1,3 +1,5 @@
+🌐 [EN](Home) · [한국어](Home-ko) · [日本語](Home-ja) · [中文](Home-zh) · [Español](Home-es)
+
 ### [🧪 SciCo-Skills](Home)
 
 - [Home](Home)

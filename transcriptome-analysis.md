@@ -1,5 +1,7 @@
 # 📈 transcriptome-analysis
 
+🌐 **English** · [한국어](transcriptome-analysis-ko) · [日本語](transcriptome-analysis-ja) · [中文](transcriptome-analysis-zh) · [Español](transcriptome-analysis-es)
+
 The standard **bulk RNA-seq** pipeline — QC → quantification → **differential expression** →
 enrichment — from raw FASTQ or a gene count matrix. Same design as the other SciCo skills: enter at
 any stage, conda-managed tools, user-provided references. DE uses **pydeseq2** (DESeq2 model, pure

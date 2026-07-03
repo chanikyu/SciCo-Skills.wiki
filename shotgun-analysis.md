@@ -1,5 +1,7 @@
 # 🦠 shotgun-analysis
 
+🌐 **English** · [한국어](shotgun-analysis-ko) · [日本語](shotgun-analysis-ja) · [中文](shotgun-analysis-zh) · [Español](shotgun-analysis-es)
+
 The standard **shotgun metagenomics** workflow, end to end — from raw FASTQ or an abundance
 table — with the **same design as [amplicon-analysis](amplicon-analysis)**: enter at any stage,
 conda-managed tools, user-provided databases. The downstream community analysis (diversity +

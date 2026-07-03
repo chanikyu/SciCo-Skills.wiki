@@ -1,5 +1,7 @@
 # 🔬 genome-analysis
 
+🌐 **English** · [한국어](genome-analysis-ko) · [日本語](genome-analysis-ja) · [中文](genome-analysis-zh) · [Español](genome-analysis-es)
+
 The standard **bacterial isolate** genome backbone — read QC → assembly → assembly QC →
 annotation → species identification — from raw FASTQ or an assembled contigs FASTA. Same design
 as [shotgun-analysis](shotgun-analysis): enter at any stage, conda-managed tools, user-provided

@@ -1,0 +1,38 @@
+# 🛡️ amr-profiling
+
+[English](amr-profiling) · [한국어](amr-profiling-ko) · [日本語](amr-profiling-ja) · 🌐 **中文** · [Español](amr-profiling-es)
+
+在一个或多个**已组装的细菌基因组**中筛查 **AMR 基因、毒力因子和质粒复制子** —— 通过 **AMRFinderPlus** 和 **abricate**。输入是一个 contigs FASTA 或一个装有它们的文件夹（批处理）。设计与其他 SciCo 技能相同：conda 管理工具、结构化输出 + 日志、诚实的判定。
+
+> 输入是**组装结果** —— 只有读段？请先用 [genome-analysis](genome-analysis-zh) 组装，再筛查。
+
+## 🤖 在 Claude 中使用
+
+> *"在这些组装结果中筛查 AMR、毒力和质粒。"*
+>
+> *"对这个基因组运行 amr-profiling —— AMRFinderPlus 加 --organism Escherichia"*
+
+## 它会运行什么
+
+| 目标 | 工具 | 数据库 |
+|---|---|---|
+| **AMR**（主要） | AMRFinderPlus | NCBI AMR（`amrfinder -u` / `--amrfinder-db`） |
+| **AMR**（次要） | abricate | CARD / ResFinder（已内置） |
+| **毒力** | abricate | VFDB（已内置） |
+| **质粒复制子** | abricate | PlasmidFinder（已内置） |
+
+批处理会得到一份跨基因组、按数据库的 abricate **存在/缺失汇总表**。
+
+## ⚠️ 注意事项
+
+- 一次基因命中预测的是**基因型，而非临床表型** —— 报告会如实说明。
+- 数据库 + 版本以及一致性/覆盖度阈值始终会被报告。
+- AMRFinderPlus 需要其数据库（`amrfinder -u`，或 `--amrfinder-db`）；缺少时 → 跳过并给出提示。
+
+## 环境
+
+单个 conda 环境 **`scico-amr`**（`ncbi-amrfinderplus`、`abricate`）—— 首次使用时创建（会先询问）。见[安装](Installation-zh)。
+
+---
+
+[← 主页](Home-zh)

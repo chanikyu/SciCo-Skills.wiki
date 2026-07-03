@@ -1,5 +1,7 @@
 # 📊 scientific-data-viz
 
+🌐 **English** · [한국어](scientific-data-viz-ko) · [日本語](scientific-data-viz-ja) · [中文](scientific-data-viz-zh) · [Español](scientific-data-viz-es)
+
 Turn **real data** into **publication-quality journal figures** (Nature / Cell / eLife style).
 Not an AI image generator — it writes `matplotlib` code that renders your **exact** numbers,
 then exports an editable vector PDF plus a reproducible script.

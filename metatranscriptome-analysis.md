@@ -1,5 +1,7 @@
 # 🧪 metatranscriptome-analysis
 
+🌐 **English** · [한국어](metatranscriptome-analysis-ko) · [日本語](metatranscriptome-analysis-ja) · [中文](metatranscriptome-analysis-zh) · [Español](metatranscriptome-analysis-es)
+
 The standard **community RNA-seq (metatranscriptome)** pipeline — QC → host removal → **rRNA removal**
 → functional + taxonomic profiling of the **active** community → differential abundance + diversity —
 from raw FASTQ or an abundance table. Same design as [shotgun-analysis](shotgun-analysis) (which it

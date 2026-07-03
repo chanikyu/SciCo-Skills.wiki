@@ -1,5 +1,7 @@
 <div align="center">
 
+🌐 **English** · [한국어](Home-ko) · [日本語](Home-ja) · [中文](Home-zh) · [Español](Home-es)
+
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/logo.png" width="150" alt="SciCo-Skills logo"/>
 
 # SciCo-Skills

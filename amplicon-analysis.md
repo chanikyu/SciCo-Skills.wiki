@@ -1,5 +1,7 @@
 # 🧬 amplicon-analysis
 
+🌐 **English** · [한국어](amplicon-analysis-ko) · [日本語](amplicon-analysis-ja) · [中文](amplicon-analysis-zh) · [Español](amplicon-analysis-es)
+
 The standard **16S/ITS microbiome** workflow, end to end, from a feature table (counts or
 relative abundance) + sample metadata. Diversity / PCoA / PERMANOVA use **scikit-bio**;
 figures and full-name statistics reuse [scientific-data-viz](scientific-data-viz).

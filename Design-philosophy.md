@@ -1,5 +1,7 @@
 # 🔬 Design philosophy
 
+🌐 **English** · [한국어](Design-philosophy-ko) · [日本語](Design-philosophy-ja) · [中文](Design-philosophy-zh) · [Español](Design-philosophy-es)
+
 The principles shared across every skill in the suite.
 
 - **Exact, not approximate** — data figures are code-rendered; values are never fabricated

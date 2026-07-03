@@ -1,5 +1,7 @@
 # 🛡️ amr-profiling
 
+🌐 **English** · [한국어](amr-profiling-ko) · [日本語](amr-profiling-ja) · [中文](amr-profiling-zh) · [Español](amr-profiling-es)
+
 Screen one or more **assembled bacterial genomes** for **AMR genes, virulence factors, and
 plasmid replicons** — via **AMRFinderPlus** and **abricate**. Input is a contigs FASTA or a
 folder of them (batch). Same design as the other SciCo skills: conda-managed tools, structured
