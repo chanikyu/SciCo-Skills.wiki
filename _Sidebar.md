@@ -9,6 +9,8 @@
 - [🔬 genome-analysis](genome-analysis)
 - [🏷️ strain-typing](strain-typing)
 - [🛡️ amr-profiling](amr-profiling)
+- [📈 transcriptome-analysis](transcriptome-analysis)
+- [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
 - [📊 scientific-data-viz](scientific-data-viz)
 - [🧫 scientific-workflow-viz](scientific-workflow-viz)
 - [🛠️ bioinfo-tool-builder](bioinfo-tool-builder)

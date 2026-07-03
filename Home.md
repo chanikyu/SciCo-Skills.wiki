@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Claude%20Code-Skills-8A2BE2?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code Skills">
-  <img src="https://img.shields.io/badge/version-1.5.0-1f77b4?style=for-the-badge" alt="version">
+  <img src="https://img.shields.io/badge/version-1.6.0-1f77b4?style=for-the-badge" alt="version">
   <img src="https://img.shields.io/badge/license-MIT-2ca02c?style=for-the-badge" alt="MIT">
   <img src="https://img.shields.io/badge/python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python">
   <a href="https://github.com/chanikyu/SciCo-Skills"><img src="https://img.shields.io/badge/repo-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository"></a>
@@ -30,6 +30,8 @@ Describe your data in natural language and Claude runs the right skill —
 | 🔬 [genome-analysis](genome-analysis) | Bacterial **isolate genome** backbone — FASTQ or contigs → QC → assembly (SPAdes/Unicycler/Shovill/SKESA/Flye/Canu/Raven) → **assembly QC** (QUAST, CheckM2) → annotation (Bakta/Prokka) → **species ID** (GTDB-Tk/ANI). Enter at any stage. |
 | 🏷️ [strain-typing](strain-typing) | Strain typing of assembled genomes — **MLST** sequence type (mlst), optional **serotyping** (SISTR/ECTyper) and **cgMLST** (chewBBACA). |
 | 🛡️ [amr-profiling](amr-profiling) | Screen assembled genomes for **AMR genes**, **virulence factors**, and **plasmid replicons** — AMRFinderPlus + abricate (CARD/ResFinder, VFDB, PlasmidFinder). |
+| 📈 [transcriptome-analysis](transcriptome-analysis) | Bulk **RNA-seq** — FASTQ or count matrix → QC → quantify (Salmon/kallisto/STAR via `--aligner`) → **differential expression (pydeseq2)** → enrichment, with PCA / volcano / heatmap. Enter at any stage. |
+| 🧪 [metatranscriptome-analysis](metatranscriptome-analysis) | Community **RNA-seq** — QC + host removal → **rRNA removal (SortMeRNA)** → functional (HUMAnN) & taxonomic (MetaPhlAn) profiling of the active community → diversity & **differential abundance**. Reuses shotgun + amplicon core. |
 | 📊 [scientific-data-viz](scientific-data-viz) | Publication-quality journal figures from real data — code-rendered so every value is exact. 20 palettes, legends outside, optional statistics (t / ANOVA / Mann–Whitney / Kruskal / correlation / log-rank / **PERMANOVA**), structured `images/` + `script/` output. |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz) | BioRender-style **concept-figure image prompts** (workflow / mechanism / comparison), with optional direct rendering via Google **Nano Banana** (Gemini image API). |
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder) | Autonomously **build a new bioinformatics tool** from a research goal — deep paper/tool survey → algorithm design → feasibility → **honest benchmark vs the real competitors** (closer to ground truth), conda-isolated, two-lens review, low-friction CLI. Reports only at 4 gates. |
