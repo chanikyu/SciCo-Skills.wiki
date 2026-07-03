@@ -6,6 +6,9 @@
 **📚 Tutorials**
 - [🧬 amplicon-analysis](amplicon-analysis)
 - [🦠 shotgun-analysis](shotgun-analysis)
+- [🔬 genome-analysis](genome-analysis)
+- [🏷️ strain-typing](strain-typing)
+- [🛡️ amr-profiling](amr-profiling)
 - [📊 scientific-data-viz](scientific-data-viz)
 - [🧫 scientific-workflow-viz](scientific-workflow-viz)
 
