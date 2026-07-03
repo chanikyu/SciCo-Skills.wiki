@@ -10,6 +10,8 @@ The principles shared across every skill in the suite.
   result can be regenerated and audited.
 - **Composable** — skills reuse each other (e.g. [amplicon-analysis](amplicon-analysis)
   renders through [scientific-data-viz](scientific-data-viz)).
+- **Effortless** — tools are built to be **low-friction**: one-command CLIs, sensible defaults, and
+  standard IO formats, so users adopt them without burden.
 
 ---
 

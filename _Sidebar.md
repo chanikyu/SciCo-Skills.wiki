@@ -11,6 +11,7 @@
 - [🛡️ amr-profiling](amr-profiling)
 - [📊 scientific-data-viz](scientific-data-viz)
 - [🧫 scientific-workflow-viz](scientific-workflow-viz)
+- [🛠️ bioinfo-tool-builder](bioinfo-tool-builder)
 
 **About**
 - [🔬 Design philosophy](Design-philosophy)
