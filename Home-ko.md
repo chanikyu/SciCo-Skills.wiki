@@ -25,17 +25,48 @@
 
 ## 📦 스킬
 
+### 마이크로바이옴 — 군집
+
+**메타지놈 (DNA)**
+
 | 스킬 | 하는 일 |
 |---|---|
 | 🧬 [amplicon-analysis](amplicon-analysis-ko) | 16S/ITS 마이크로바이옴 파이프라인 — FASTQ(DADA2) 또는 피처 테이블 → 전처리 → **알파** 및 **베타** 다양성(거리, PCoA, PERMANOVA) → **차등 존재비(differential abundance)** — 저널용 그림 포함. 어느 단계에서든 시작 가능하며, scikit-bio 기반이고 `scientific-data-viz`를 재사용합니다. |
 | 🦠 [shotgun-analysis](shotgun-analysis-ko) | 샷건 메타지노믹스 — QC + 숙주 제거 → **리드 기반** 프로파일링(MetaPhlAn / Kraken2+Bracken, HUMAnN) **또는** **어셈블리 기반** MAG(MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → 다양성 및 **차등 존재비**. amplicon-analysis 코어를 재사용합니다. |
+
+**메타전사체 (RNA)**
+
+| 스킬 | 하는 일 |
+|---|---|
+| 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ko) | 군집 **RNA-seq** — QC + 숙주 제거 → **rRNA 제거(SortMeRNA)** → 활성 군집에 대한 기능적(HUMAnN) 및 분류학적(MetaPhlAn) 프로파일링 → 다양성 및 **차등 존재비**. shotgun + amplicon 코어를 재사용합니다. |
+
+### 분리주 — 단일 균주
+
+**게놈 (DNA)**
+
+| 스킬 | 하는 일 |
+|---|---|
 | 🔬 [genome-analysis](genome-analysis-ko) | 세균 **분리주 게놈** 백본 — FASTQ 또는 contig → QC → 어셈블리(SPAdes/Unicycler/Shovill/SKESA/Flye/Canu/Raven) → **어셈블리 QC**(QUAST, CheckM2) → 어노테이션(Bakta/Prokka) → **종 동정**(GTDB-Tk/ANI). 어느 단계에서든 시작 가능. |
 | 🏷️ [strain-typing](strain-typing-ko) | 어셈블된 게놈의 균주 타이핑 — **MLST** 시퀀스 타입(mlst), 선택적 **혈청형 분석(serotyping)**(SISTR/ECTyper)과 **cgMLST**(chewBBACA). |
 | 🛡️ [amr-profiling](amr-profiling-ko) | 어셈블된 게놈에서 **AMR 유전자**, **병독성 인자(virulence factor)**, **플라스미드 레플리콘(plasmid replicon)** 검출 — AMRFinderPlus + abricate(CARD/ResFinder, VFDB, PlasmidFinder). |
+
+**전사체 (RNA)**
+
+| 스킬 | 하는 일 |
+|---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-ko) | 벌크 **RNA-seq** — FASTQ 또는 카운트 행렬 → QC → 정량(`--aligner`로 Salmon/kallisto/STAR) → **차등 발현(differential expression, pydeseq2)** → 농축 분석(enrichment), PCA / 볼케이노 / 히트맵 포함. 어느 단계에서든 시작 가능. |
-| 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ko) | 군집 **RNA-seq** — QC + 숙주 제거 → **rRNA 제거(SortMeRNA)** → 활성 군집에 대한 기능적(HUMAnN) 및 분류학적(MetaPhlAn) 프로파일링 → 다양성 및 **차등 존재비**. shotgun + amplicon 코어를 재사용합니다. |
+
+### 시각화
+
+| 스킬 | 하는 일 |
+|---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-ko) | 실제 데이터로부터 출판 품질의 저널 그림 생성 — 코드로 렌더링되어 모든 수치가 정확합니다. 20가지 팔레트, 범례 바깥 배치, 선택적 통계(t / ANOVA / Mann–Whitney / Kruskal / 상관 / 로그순위(log-rank) / **PERMANOVA**), 구조화된 `images/` + `script/` 출력. |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz-ko) | BioRender 스타일의 **개념 그림 이미지 프롬프트**(워크플로우 / 메커니즘 / 비교), 선택적으로 Google **Nano Banana**(Gemini image API)를 통한 직접 렌더링 지원. |
+
+### 도구 제작
+
+| 스킬 | 하는 일 |
+|---|---|
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder-ko) | 연구 목표로부터 **새로운 생물정보학 도구를 자율적으로 구축** — 심층 논문/도구 조사 → 알고리즘 설계 → 타당성 검토 → **실제 경쟁 도구와의 정직한 벤치마크**(정답에 더 가까운지), conda로 격리, 두 관점 리뷰, 낮은 진입 장벽의 CLI. 4개 게이트에서만 보고합니다. |
 
 ## 🚀 빠른 시작
