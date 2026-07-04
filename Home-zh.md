@@ -25,7 +25,8 @@
 
 ## 📦 技能
 
-### 微生物组 —— 群落
+<details open>
+<summary><b>微生物组 —— 群落</b></summary>
 
 **宏基因组（DNA）**
 
@@ -40,7 +41,10 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-zh) | 群落 **RNA-seq** —— 质控 + 去宿主 → **去除 rRNA（SortMeRNA）** → 对活跃群落进行功能（HUMAnN）与分类（MetaPhlAn）分析 → 多样性与**差异丰度**。复用 shotgun + amplicon 核心。 |
 
-### 分离株 —— 单一生物
+</details>
+
+<details open>
+<summary><b>分离株 —— 单一生物</b></summary>
 
 **基因组（DNA）**
 
@@ -56,18 +60,26 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-zh) | Bulk **RNA-seq** —— 从 FASTQ 或计数矩阵出发 → 质控 → 定量（通过 `--aligner` 选择 Salmon/kallisto/STAR）→ **差异表达（pydeseq2）** → 富集分析，附带 PCA / 火山图 / 热图。可从任意阶段进入。 |
 
-### 可视化
+</details>
+
+<details open>
+<summary><b>可视化</b></summary>
 
 | 技能 | 功能 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-zh) | 从真实数据生成出版级期刊图表 —— 由代码渲染，每个数值都精确无误。20 种配色方案、图例置于图外、可选统计检验（t / ANOVA / Mann–Whitney / Kruskal / 相关性 / log-rank / **PERMANOVA**）、结构化的 `images/` + `script/` 输出。 |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz-zh) | BioRender 风格的**概念图像提示词**（工作流 / 机制 / 对比），可选通过 Google **Nano Banana**（Gemini 图像 API）直接渲染。 |
 
-### 工具构建
+</details>
+
+<details open>
+<summary><b>工具构建</b></summary>
 
 | 技能 | 功能 |
 |---|---|
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder-zh) | 从研究目标出发，自主**构建全新的生物信息学工具** —— 深度调研论文/工具 → 算法设计 → 可行性验证 → **与真实竞品的诚实基准测试**（更接近真值），conda 隔离、双视角审查、低摩擦 CLI。仅在 4 个关卡处汇报。 |
+
+</details>
 
 ## 🚀 快速开始
 

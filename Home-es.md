@@ -25,7 +25,8 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 ## 📦 Habilidades
 
-### Microbioma — comunidad
+<details open>
+<summary><b>Microbioma — comunidad</b></summary>
 
 **Metagenoma (ADN)**
 
@@ -40,7 +41,10 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-es) | **RNA-seq** de comunidad — QC + eliminación del hospedador → **eliminación de rRNA (SortMeRNA)** → perfilado funcional (HUMAnN) y taxonómico (MetaPhlAn) de la comunidad activa → diversidad y **abundancia diferencial**. Reutiliza el núcleo de shotgun + amplicon. |
 
-### Aislado — organismo único
+</details>
+
+<details open>
+<summary><b>Aislado — organismo único</b></summary>
 
 **Genoma (ADN)**
 
@@ -56,18 +60,26 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-es) | **RNA-seq** en masa (bulk) — FASTQ o matriz de conteos → QC → cuantificación (Salmon/kallisto/STAR mediante `--aligner`) → **expresión diferencial (pydeseq2)** → enriquecimiento, con PCA / volcano / heatmap. Entra en cualquier etapa. |
 
-### Visualización
+</details>
+
+<details open>
+<summary><b>Visualización</b></summary>
 
 | Habilidad | Qué hace |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-es) | Figuras de revista con calidad de publicación a partir de datos reales — renderizadas por código para que cada valor sea exacto. 20 paletas, leyendas fuera del gráfico, estadísticas opcionales (t / ANOVA / Mann–Whitney / Kruskal / correlación / log-rank / **PERMANOVA**), salida estructurada `images/` + `script/`. |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz-es) | **Prompts de imagen para figuras conceptuales** estilo BioRender (flujo de trabajo / mecanismo / comparación), con renderizado directo opcional mediante Google **Nano Banana** (API de imágenes de Gemini). |
 
-### Construcción de herramientas
+</details>
+
+<details open>
+<summary><b>Construcción de herramientas</b></summary>
 
 | Habilidad | Qué hace |
 |---|---|
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder-es) | **Construye de forma autónoma una nueva herramienta bioinformática** a partir de un objetivo de investigación — estudio profundo de artículos/herramientas → diseño de algoritmo → viabilidad → **benchmark honesto frente a los competidores reales** (más cercano a la verdad fundamental), aislado con conda, revisión de doble enfoque, CLI de baja fricción. Solo informa en 4 puertas. |
+
+</details>
 
 ## 🚀 Inicio rápido
 

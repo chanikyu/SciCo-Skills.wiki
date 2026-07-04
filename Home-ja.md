@@ -25,7 +25,8 @@
 
 ## 📦 スキル
 
-### マイクロバイオーム — 群集
+<details open>
+<summary><b>マイクロバイオーム — 群集</b></summary>
 
 **メタゲノム（DNA）**
 
@@ -40,7 +41,10 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ja) | 群集 **RNA-seq** — QC＋宿主除去 → **rRNA 除去（SortMeRNA）** → 活動中の群集の機能的（HUMAnN）・分類学的（MetaPhlAn）プロファイリング → 多様性・**示差的存在量**。shotgun + amplicon のコアを再利用。 |
 
-### 分離株 — 単一生物
+</details>
+
+<details open>
+<summary><b>分離株 — 単一生物</b></summary>
 
 **ゲノム（DNA）**
 
@@ -56,18 +60,26 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-ja) | バルク **RNA-seq** — FASTQ またはカウント行列 → QC → 定量（`--aligner` で Salmon/kallisto/STAR）→ **発現変動解析（differential expression、pydeseq2）** → エンリッチメント、PCA / ボルケーノ / ヒートマップつき。任意の段階から開始可能。 |
 
-### 可視化
+</details>
+
+<details open>
+<summary><b>可視化</b></summary>
 
 | スキル | 機能 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-ja) | 実データから作る出版品質のジャーナル図 — コードで描画するため全ての値が正確。20 種のパレット、凡例は外側配置、オプションの統計（t / ANOVA / Mann–Whitney / Kruskal / 相関 / log-rank / **PERMANOVA**）、構造化された `images/` + `script/` 出力。 |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz-ja) | BioRender スタイルの**概念図の画像プロンプト**（ワークフロー / メカニズム / 比較）。オプションで Google **Nano Banana**（Gemini 画像 API）による直接描画にも対応。 |
 
-### ツール構築
+</details>
+
+<details open>
+<summary><b>ツール構築</b></summary>
 
 | スキル | 機能 |
 |---|---|
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder-ja) | 研究目標から**新しいバイオインフォマティクスツールを自律的に構築** — 論文/ツールの徹底調査 → アルゴリズム設計 → 実現可能性 → **実在する競合ツールとの誠実なベンチマーク**（真値により近く）、conda 分離、二視点レビュー、低摩擦の CLI。報告は 4 つのゲートのみ。 |
+
+</details>
 
 ## 🚀 クイックスタート
 

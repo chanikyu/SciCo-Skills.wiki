@@ -25,7 +25,8 @@
 
 ## 📦 스킬
 
-### 마이크로바이옴 — 군집
+<details open>
+<summary><b>마이크로바이옴 — 군집</b></summary>
 
 **메타지놈 (DNA)**
 
@@ -40,7 +41,10 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ko) | 군집 **RNA-seq** — QC + 숙주 제거 → **rRNA 제거(SortMeRNA)** → 활성 군집에 대한 기능적(HUMAnN) 및 분류학적(MetaPhlAn) 프로파일링 → 다양성 및 **차등 존재비**. shotgun + amplicon 코어를 재사용합니다. |
 
-### 분리주 — 단일 균주
+</details>
+
+<details open>
+<summary><b>분리주 — 단일 균주</b></summary>
 
 **게놈 (DNA)**
 
@@ -56,18 +60,26 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-ko) | 벌크 **RNA-seq** — FASTQ 또는 카운트 행렬 → QC → 정량(`--aligner`로 Salmon/kallisto/STAR) → **차등 발현(differential expression, pydeseq2)** → 농축 분석(enrichment), PCA / 볼케이노 / 히트맵 포함. 어느 단계에서든 시작 가능. |
 
-### 시각화
+</details>
+
+<details open>
+<summary><b>시각화</b></summary>
 
 | 스킬 | 하는 일 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-ko) | 실제 데이터로부터 출판 품질의 저널 그림 생성 — 코드로 렌더링되어 모든 수치가 정확합니다. 20가지 팔레트, 범례 바깥 배치, 선택적 통계(t / ANOVA / Mann–Whitney / Kruskal / 상관 / 로그순위(log-rank) / **PERMANOVA**), 구조화된 `images/` + `script/` 출력. |
 | 🧫 [scientific-workflow-viz](scientific-workflow-viz-ko) | BioRender 스타일의 **개념 그림 이미지 프롬프트**(워크플로우 / 메커니즘 / 비교), 선택적으로 Google **Nano Banana**(Gemini image API)를 통한 직접 렌더링 지원. |
 
-### 도구 제작
+</details>
+
+<details open>
+<summary><b>도구 제작</b></summary>
 
 | 스킬 | 하는 일 |
 |---|---|
 | 🛠️ [bioinfo-tool-builder](bioinfo-tool-builder-ko) | 연구 목표로부터 **새로운 생물정보학 도구를 자율적으로 구축** — 심층 논문/도구 조사 → 알고리즘 설계 → 타당성 검토 → **실제 경쟁 도구와의 정직한 벤치마크**(정답에 더 가까운지), conda로 격리, 두 관점 리뷰, 낮은 진입 장벽의 CLI. 4개 게이트에서만 보고합니다. |
+
+</details>
 
 ## 🚀 빠른 시작
 
