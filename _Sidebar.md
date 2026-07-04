@@ -7,24 +7,43 @@
 
 **📚 Tutorials**
 
-- 🦠 **Microbiome** — community
-  - *Metagenome (DNA)*
-    - [🧬 amplicon-analysis](amplicon-analysis)
-    - [🦠 shotgun-analysis](shotgun-analysis)
-  - *Metatranscriptome (RNA)*
-    - [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
-- 🧬 **Isolate** — single organism
-  - *Genome (DNA)*
-    - [🔬 genome-analysis](genome-analysis)
-    - [🏷️ strain-typing](strain-typing)
-    - [🛡️ amr-profiling](amr-profiling)
-  - *Transcriptome (RNA)*
-    - [📈 transcriptome-analysis](transcriptome-analysis)
-- 📊 **Visualization**
-  - [📊 scientific-data-viz](scientific-data-viz)
-  - [🧫 scientific-workflow-viz](scientific-workflow-viz)
-- 🛠️ **Tool building**
-  - [🛠️ bioinfo-tool-builder](bioinfo-tool-builder)
+<details>
+<summary>🦠 <b>Microbiome</b> — community</summary>
+
+- *Metagenome (DNA)*
+  - [🧬 amplicon-analysis](amplicon-analysis)
+  - [🦠 shotgun-analysis](shotgun-analysis)
+- *Metatranscriptome (RNA)*
+  - [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
+
+</details>
+
+<details>
+<summary>🧬 <b>Isolate</b> — single organism</summary>
+
+- *Genome (DNA)*
+  - [🔬 genome-analysis](genome-analysis)
+  - [🏷️ strain-typing](strain-typing)
+  - [🛡️ amr-profiling](amr-profiling)
+- *Transcriptome (RNA)*
+  - [📈 transcriptome-analysis](transcriptome-analysis)
+
+</details>
+
+<details>
+<summary>📊 <b>Visualization</b></summary>
+
+- [📊 scientific-data-viz](scientific-data-viz)
+- [🧫 scientific-workflow-viz](scientific-workflow-viz)
+
+</details>
+
+<details>
+<summary>🛠️ <b>Tool building</b></summary>
+
+- [🛠️ bioinfo-tool-builder](bioinfo-tool-builder)
+
+</details>
 
 **About**
 - [🔬 Design philosophy](Design-philosophy)

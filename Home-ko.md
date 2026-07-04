@@ -25,7 +25,7 @@
 
 ## 📦 스킬
 
-<details open>
+<details>
 <summary><b>마이크로바이옴 — 군집</b></summary>
 
 **메타지놈 (DNA)**
@@ -43,7 +43,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>분리주 — 단일 균주</b></summary>
 
 **게놈 (DNA)**
@@ -62,7 +62,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>시각화</b></summary>
 
 | 스킬 | 하는 일 |
@@ -72,7 +72,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>도구 제작</b></summary>
 
 | 스킬 | 하는 일 |

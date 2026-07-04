@@ -25,7 +25,7 @@
 
 ## 📦 スキル
 
-<details open>
+<details>
 <summary><b>マイクロバイオーム — 群集</b></summary>
 
 **メタゲノム（DNA）**
@@ -43,7 +43,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>分離株 — 単一生物</b></summary>
 
 **ゲノム（DNA）**
@@ -62,7 +62,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>可視化</b></summary>
 
 | スキル | 機能 |
@@ -72,7 +72,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>ツール構築</b></summary>
 
 | スキル | 機能 |

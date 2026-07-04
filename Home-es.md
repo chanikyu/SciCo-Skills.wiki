@@ -25,7 +25,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 ## 📦 Habilidades
 
-<details open>
+<details>
 <summary><b>Microbioma — comunidad</b></summary>
 
 **Metagenoma (ADN)**
@@ -43,7 +43,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 </details>
 
-<details open>
+<details>
 <summary><b>Aislado — organismo único</b></summary>
 
 **Genoma (ADN)**
@@ -62,7 +62,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 </details>
 
-<details open>
+<details>
 <summary><b>Visualización</b></summary>
 
 | Habilidad | Qué hace |
@@ -72,7 +72,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 </details>
 
-<details open>
+<details>
 <summary><b>Construcción de herramientas</b></summary>
 
 | Habilidad | Qué hace |

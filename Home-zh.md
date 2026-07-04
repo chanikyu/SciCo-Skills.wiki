@@ -25,7 +25,7 @@
 
 ## 📦 技能
 
-<details open>
+<details>
 <summary><b>微生物组 —— 群落</b></summary>
 
 **宏基因组（DNA）**
@@ -43,7 +43,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>分离株 —— 单一生物</b></summary>
 
 **基因组（DNA）**
@@ -62,7 +62,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>可视化</b></summary>
 
 | 技能 | 功能 |
@@ -72,7 +72,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>工具构建</b></summary>
 
 | 技能 | 功能 |

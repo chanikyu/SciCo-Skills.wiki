@@ -25,7 +25,7 @@ Describe your data in natural language and Claude runs the right skill —
 
 ## 📦 Skills
 
-<details open>
+<details>
 <summary><b>🦠 Microbiome — community</b></summary>
 
 **Metagenome (DNA)**
@@ -43,7 +43,7 @@ Describe your data in natural language and Claude runs the right skill —
 
 </details>
 
-<details open>
+<details>
 <summary><b>🧬 Isolate — single organism</b></summary>
 
 **Genome (DNA)**
@@ -62,7 +62,7 @@ Describe your data in natural language and Claude runs the right skill —
 
 </details>
 
-<details open>
+<details>
 <summary><b>📊 Visualization</b></summary>
 
 | Skill | What it does |
@@ -72,7 +72,7 @@ Describe your data in natural language and Claude runs the right skill —
 
 </details>
 
-<details open>
+<details>
 <summary><b>🛠️ Tool building</b></summary>
 
 | Skill | What it does |
