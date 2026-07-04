@@ -6,7 +6,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 Luego solo describe tus datos o tu figura — Claude carga la habilidad correspondiente.

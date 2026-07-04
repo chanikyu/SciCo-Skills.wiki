@@ -6,7 +6,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 あとはデータや図を説明するだけ — Claude が該当するスキルを読み込みます。

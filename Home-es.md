@@ -85,7 +85,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 Configuración completa en la página de [Instalación](Installation-es).

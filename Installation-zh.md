@@ -6,7 +6,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 之后只需描述你的数据或想要的图表 —— Claude 会加载对应的技能。

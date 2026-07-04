@@ -85,7 +85,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 詳しいセットアップは [Installation](Installation-ja) ページを参照。

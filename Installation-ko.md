@@ -6,7 +6,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 그 다음 데이터나 그림을 설명하기만 하면 — Claude가 알맞은 스킬을 불러옵니다.

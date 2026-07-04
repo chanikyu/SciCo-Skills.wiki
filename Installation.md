@@ -6,7 +6,7 @@
 
 ```
 /plugin marketplace add chanikyu/SciCo-Skills
-/plugin install SciCo-Skills
+/plugin install scico-skills
 ```
 
 Then just describe your data or figure — Claude loads the matching skill.
