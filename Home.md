@@ -41,6 +41,18 @@ Describe your data in natural language and Claude runs the right skill —
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis) | Community **RNA-seq** — QC + host removal → **rRNA removal (SortMeRNA)** → functional (HUMAnN) & taxonomic (MetaPhlAn) profiling of the active community → diversity & **differential abundance**. Reuses shotgun + amplicon core. |
 
+**Metabolome**
+
+| Skill | What it does |
+|---|---|
+| ⚗️ [microbiome-metabolome-analysis](microbiome-metabolome-analysis) | **Metabolomics** from an annotated feature table — filtering/imputation → PQN → log+Pareto → univariate (BH-FDR, volcano) → PCA / **PLS-DA + VIP + permutation** → heatmap; optional pathway ORA. |
+
+**Multi-omics integration**
+
+| Skill | What it does |
+|---|---|
+| 🔗 [microbiome-multiomics-analysis](microbiome-multiomics-analysis) | **Integrate** paired metagenome + metatranscriptome + metabolome — CLR/log per omic → per-omic **PERMANOVA** → cross-omic **Spearman network (BH-FDR)** → **Procrustes/Mantel** concordance; optional MOFA+. |
+
 </details>
 
 <details>

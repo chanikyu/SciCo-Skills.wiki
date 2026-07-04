@@ -41,6 +41,18 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-zh) | 群落 **RNA-seq** —— 质控 + 去宿主 → **去除 rRNA（SortMeRNA）** → 对活跃群落进行功能（HUMAnN）与分类（MetaPhlAn）分析 → 多样性与**差异丰度**。复用 shotgun + amplicon 核心。 |
 
+**代谢组**
+
+| 技能 | 功能 |
+|---|---|
+| ⚗️ [microbiome-metabolome-analysis](microbiome-metabolome-analysis-zh) | 从已注释特征表出发的代谢组学 —— 过滤 / 插补 → PQN → log+Pareto → **单变量**（BH-FDR、火山图）→ PCA / PLS-DA + VIP + 置换检验 → 热图；可选 ORA。 |
+
+**多组学整合**
+
+| 技能 | 功能 |
+|---|---|
+| 🔗 [microbiome-multiomics-analysis](microbiome-multiomics-analysis-zh) | 整合配对的宏基因组 + 宏转录组 + 代谢组 —— 各组学 CLR/log → **PERMANOVA** → 跨组学 Spearman 网络（BH-FDR）→ Procrustes/Mantel 一致性；可选 MOFA+。 |
+
 </details>
 
 <details>

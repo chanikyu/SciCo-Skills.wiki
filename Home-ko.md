@@ -41,6 +41,18 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ko) | 군집 **RNA-seq** — QC + 숙주 제거 → **rRNA 제거(SortMeRNA)** → 활성 군집에 대한 기능적(HUMAnN) 및 분류학적(MetaPhlAn) 프로파일링 → 다양성 및 **차등 존재비**. shotgun + amplicon 코어를 재사용합니다. |
 
+**메타볼롬 (대사물질)**
+
+| 스킬 | 하는 일 |
+|---|---|
+| ⚗️ [microbiome-metabolome-analysis](microbiome-metabolome-analysis-ko) | 주석된 피처 테이블에서 시작하는 메타볼로믹스 — 필터링/대치 → PQN → log+Pareto → 단변량(BH-FDR, 볼케이노) → PCA / PLS-DA + VIP + 순열검정 → 히트맵; 선택적 ORA. |
+
+**멀티오믹스 통합**
+
+| 스킬 | 하는 일 |
+|---|---|
+| 🔗 [microbiome-multiomics-analysis](microbiome-multiomics-analysis-ko) | 짝지어진 메타지놈 + 메타전사체 + 메타볼롬 통합 — 오믹스별 CLR/log → PERMANOVA → 오믹스 간 Spearman 네트워크(BH-FDR) → Procrustes/Mantel 일치도; 선택적 MOFA+. |
+
 </details>
 
 <details>

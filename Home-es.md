@@ -41,6 +41,18 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-es) | **RNA-seq** de comunidad — QC + eliminación del hospedador → **eliminación de rRNA (SortMeRNA)** → perfilado funcional (HUMAnN) y taxonómico (MetaPhlAn) de la comunidad activa → diversidad y **abundancia diferencial**. Reutiliza el núcleo de shotgun + amplicon. |
 
+**Metaboloma**
+
+| Habilidad | Qué hace |
+|---|---|
+| ⚗️ [microbiome-metabolome-analysis](microbiome-metabolome-analysis-es) | Metabolómica a partir de una tabla de features anotada — filtrado/imputación → PQN → log+Pareto → univariante (BH-FDR, volcano) → PCA / PLS-DA + VIP + permutación → heatmap; ORA opcional. |
+
+**Integración multiómica**
+
+| Habilidad | Qué hace |
+|---|---|
+| 🔗 [microbiome-multiomics-analysis](microbiome-multiomics-analysis-es) | Integra metagenoma + metatranscriptoma + metaboloma emparejados — CLR/log por ómica → PERMANOVA → red de Spearman inter-ómica (BH-FDR) → concordancia por Procrustes/Mantel; MOFA+ opcional. |
+
 </details>
 
 <details>

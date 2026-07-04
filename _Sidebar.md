@@ -15,6 +15,10 @@
   - [🦠 shotgun-analysis](shotgun-analysis)
 - *Metatranscriptome (RNA)*
   - [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
+- *Metabolome*
+  - [⚗️ microbiome-metabolome-analysis](microbiome-metabolome-analysis)
+- *Multi-omics integration*
+  - [🔗 microbiome-multiomics-analysis](microbiome-multiomics-analysis)
 
 </details>
 

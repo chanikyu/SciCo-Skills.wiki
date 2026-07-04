@@ -41,6 +41,18 @@
 |---|---|
 | 🧪 [metatranscriptome-analysis](metatranscriptome-analysis-ja) | 群集 **RNA-seq** — QC＋宿主除去 → **rRNA 除去（SortMeRNA）** → 活動中の群集の機能的（HUMAnN）・分類学的（MetaPhlAn）プロファイリング → 多様性・**示差的存在量**。shotgun + amplicon のコアを再利用。 |
 
+**メタボローム（Metabolome）**
+
+| スキル | 機能 |
+|---|---|
+| ⚗️ [microbiome-metabolome-analysis](microbiome-metabolome-analysis-ja) | アノテーション済み feature table からのメタボロミクス — フィルタリング／欠測値補完 → PQN → log+Pareto → **単変量解析**（BH-FDR、volcano）→ PCA / PLS-DA + VIP + 並べ替え検定 → ヒートマップ；オプションで **ORA**。 |
+
+**マルチオミクス統合（Multi-omics integration）**
+
+| スキル | 機能 |
+|---|---|
+| 🔗 [microbiome-multiomics-analysis](microbiome-multiomics-analysis-ja) | ペアリングされた**メタゲノム + メタトランスクリプトーム + メタボローム**を統合 — オミクスごとの CLR/log → **PERMANOVA** → オミクス間 Spearman ネットワーク（BH-FDR）→ Procrustes/Mantel 一致性；オプションで **MOFA+**。 |
+
 </details>
 
 <details>
