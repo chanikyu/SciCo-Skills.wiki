@@ -33,6 +33,24 @@ contigs.fasta ┬─(QUAST + CheckM2)→ assembly QC
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/genome-example.png" width="96%" alt="genome-analysis result: assembly contiguity, contig sizes, assembly vs reference (matching GC)"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/genome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / contigs FASTA / genome (stage auto-detected)
+    out_dir="results",
+    assembler="spades",           # short-read assembler (long/hybrid also supported)
+    long_reads=None,              # path to long reads to enable hybrid assembly
+    annotator="bakta",            # or "prokka"
+    speciesid="gtdbtk",           # or "fastani"
+    threads=8,
+)
+```
+
 ## ⚠️ 运行前须知 —— 注意事项
 
 - **数据库体积庞大且需用户自备：** **GTDB-Tk 约 100 GB**、Bakta 约 30–70 GB、CheckM2（较小）。缺少某个数据库时 → 对应阶段会被跳过并给出提示，绝不伪造。

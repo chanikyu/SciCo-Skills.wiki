@@ -33,6 +33,26 @@ counts + metadata ─(pydeseq2: size factors → dispersion → Wald → BH-FDR)
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/transcriptome-example.png" width="96%" alt="transcriptome-analysis result: PCA, volcano, heatmap"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/transcriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / count matrix (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    aligner="salmon",             # quantifier (e.g. salmon)
+    ref_level=None,               # baseline/control level of the condition
+    min_count=10,                 # low-count gene filter
+    padj_thr=0.05, lfc_thr=1.0,
+    threads=4,
+)
+```
+
 ## 참고
 
 - pydeseq2는 원시 **카운트**(TPM/FPKM 아님)가 필요합니다; 저카운트 유전자는 필터링되고 보고됩니다.

@@ -36,6 +36,24 @@ realidad honesta). Renderizado por código con [scientific-data-viz](scientific-
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metabolomics-example.png" width="96%" alt="metabolomics-analysis result: QC RSD, QC-RLSC drift correction, annotation MSI levels"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/metabolomics-analysis")
+import pipeline
+pipeline.run(
+    input_path="feature_table.csv",  # raw dir (feature detection) or feature table (stage auto-detected)
+    metadata="metadata.csv",         # sample_id + group column
+    out_dir="results",
+    platform="lc",                   # "lc" (LC-MS) or "gc" (GC-MS)
+    engine="asari",                  # LC feature-detection engine
+    mode="pos",                      # ionization mode: "pos" or "neg"
+    max_rsd=0.30,                    # drop features with QC RSD above this
+)
+```
+
 ## Notas
 
 - **Orden del QC**: filtro de blancos → corrección de deriva QC-RLSC → filtro RSD (deriva antes que RSD).

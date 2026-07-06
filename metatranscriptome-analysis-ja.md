@@ -37,6 +37,25 @@ PCoA + PERMANOVA、95% 楕円）、**D** パスウェイごとの発現変動。
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metatranscriptome-example.png" width="96%" alt="metatranscriptome-analysis result: pathway composition, alpha, beta PCoA, differential by pathway"/>
 </p>
 
+## 直接実行する（Python）
+
+スキルがこれを代わりに実行しますが、自分で実行することもできます:
+
+```python
+import sys; sys.path.insert(0, "skills/metatranscriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    profiler="humann",            # functional/taxonomic profiler
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+    threads=4,
+)
+```
+
 ## 注意
 
 - **rRNA 除去（SortMeRNA）はメタトランスクリプトームに必須**です。除去された%を報告します。

@@ -28,6 +28,22 @@
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/strain-typing")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    serotyper=None,               # e.g. "ectyper"/"seqsero2"/"sistr" to add serotyping
+    cgmlst_scheme=None,           # cgMLST scheme name to add core-genome MLST
+    threads=4,
+)
+```
+
 ## ⚠️ 注意事项
 
 - 血清型分型**特定于物种** —— 只会运行匹配的工具，且技能会说明用的是哪个。

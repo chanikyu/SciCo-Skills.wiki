@@ -37,6 +37,25 @@ PCoA + PERMANOVA, 95% 타원), **D** 경로별 차등 발현. [scientific-data-v
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metatranscriptome-example.png" width="96%" alt="metatranscriptome-analysis result: pathway composition, alpha, beta PCoA, differential by pathway"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/metatranscriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    profiler="humann",            # functional/taxonomic profiler
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+    threads=4,
+)
+```
+
 ## 참고
 
 - **rRNA 제거(SortMeRNA)는 메타트랜스크립톰에 필수**입니다; 제거된 % 가 보고됩니다.

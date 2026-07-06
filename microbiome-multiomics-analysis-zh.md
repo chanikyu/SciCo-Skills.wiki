@@ -37,6 +37,28 @@
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-multiomics-example.png" width="96%" alt="microbiome-multiomics-analysis result: PERMANOVA per omic, cross-omic correlation heatmap, Procrustes concordance"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-multiomics-analysis")
+import pipeline
+pipeline.run(
+    omics={                       # one table per omic (samples x features)
+        "microbiome": "genus.csv",
+        "metabolome": "metabolites.csv",
+    },
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    min_overlap=8,                # min shared samples required across omics
+    top_n=200,                    # features kept per omic for integration
+    do_mofa=False,                # True to add MOFA+ latent factors
+    do_plsda=False,               # True to add PLS-DA
+)
+```
+
 ## 说明
 
 - **组成型组学在相关性/PERMANOVA 之前先做 CLR 变换**（原始相对丰度会产生虚假的负相关）；

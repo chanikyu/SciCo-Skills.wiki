@@ -33,6 +33,26 @@ exacta por [scientific-data-viz](scientific-data-viz-es); la entrada son datos d
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/transcriptome-example.png" width="96%" alt="transcriptome-analysis result: PCA, volcano, heatmap"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/transcriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / count matrix (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    aligner="salmon",             # quantifier (e.g. salmon)
+    ref_level=None,               # baseline/control level of the condition
+    min_count=10,                 # low-count gene filter
+    padj_thr=0.05, lfc_thr=1.0,
+    threads=4,
+)
+```
+
 ## Notas
 
 - pydeseq2 necesita **conteos** crudos (no TPM/FPKM); los genes de bajo conteo se filtran y se informan.

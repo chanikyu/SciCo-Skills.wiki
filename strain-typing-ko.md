@@ -34,6 +34,22 @@ SciCo 스킬과 동일한 설계: conda로 관리되는 도구, 구조화된 출
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/strain-typing")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    serotyper=None,               # e.g. "ectyper"/"seqsero2"/"sistr" to add serotyping
+    cgmlst_scheme=None,           # cgMLST scheme name to add core-genome MLST
+    threads=4,
+)
+```
+
 ## ⚠️ 참고
 
 - 혈청형 분석은 **생물종 특이적**입니다 — 일치하는 도구만 실행되며, 스킬이 어느 것인지 알려줍니다.

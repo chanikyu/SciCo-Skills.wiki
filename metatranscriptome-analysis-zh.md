@@ -30,6 +30,25 @@ abundance (functions OR taxa) → CORE (reused): preprocess → alpha → beta (
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metatranscriptome-example.png" width="96%" alt="metatranscriptome-analysis result: pathway composition, alpha, beta PCoA, differential by pathway"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/metatranscriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    profiler="humann",            # functional/taxonomic profiler
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+    threads=4,
+)
+```
+
 ## 注意事项
 
 - **去除 rRNA（SortMeRNA）对宏转录组至关重要**；被去除的百分比会被报告。

@@ -37,6 +37,25 @@ Disease) — **A** composición de rutas expresadas, **B** diversidad alfa, **C*
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metatranscriptome-example.png" width="96%" alt="metatranscriptome-analysis result: pathway composition, alpha, beta PCoA, differential by pathway"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/metatranscriptome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + condition column
+    condition="condition",
+    out_dir="results",
+    profiler="humann",            # functional/taxonomic profiler
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+    threads=4,
+)
+```
+
 ## Notas
 
 - **La eliminación de rRNA (SortMeRNA) es esencial** para los metatranscriptomas; se informa el % eliminado.

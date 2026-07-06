@@ -31,6 +31,22 @@
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/amr-profiling")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    organism=None,                # e.g. "Escherichia"/"Salmonella" for organism-specific AMR calls
+    amrfinder_db=None,            # prebuilt AMRFinderPlus DB path (else tool default)
+    threads=4,
+)
+```
+
 ## ⚠️ 注意事项
 
 - 一次基因命中预测的是**基因型，而非临床表型** —— 报告会如实说明。

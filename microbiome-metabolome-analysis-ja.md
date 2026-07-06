@@ -37,6 +37,25 @@ VIP（>1）で選んだ上位特徴。[scientific-data-viz](scientific-data-viz-
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-metabolome-example.png" width="96%" alt="microbiome-metabolome-analysis result: PCA, volcano, PLS-DA, VIP"/>
 </p>
 
+## 直接実行する（Python）
+
+スキルがこれを代わりに実行しますが、自分で実行することもできます:
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-metabolome-analysis")
+import pipeline
+pipeline.run(
+    input_path="metabolites.csv", # samples x metabolites table
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    impute="halfmin",             # missing-value imputation
+    norm="pqn",                   # normalization (probabilistic quotient)
+    scale="pareto",               # scaling before multivariate stats
+    padj_thr=0.05, lfc_thr=1.0,
+)
+```
+
 ## 注意
 
 - 順序は固定: **filter → PQN → log + Pareto → stats**、すべて group-blind（リークなし）。

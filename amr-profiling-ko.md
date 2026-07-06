@@ -38,6 +38,22 @@
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/amr-profiling")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    organism=None,                # e.g. "Escherichia"/"Salmonella" for organism-specific AMR calls
+    amrfinder_db=None,            # prebuilt AMRFinderPlus DB path (else tool default)
+    threads=4,
+)
+```
+
 ## ⚠️ 참고
 
 - 유전자 히트는 **임상 표현형이 아니라 유전형을 예측**합니다 — 리포트에 그렇게 명시됩니다.

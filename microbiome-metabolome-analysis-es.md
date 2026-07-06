@@ -37,6 +37,25 @@ permutación, **D** features principales por VIP (>1). Renderizado por código c
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-metabolome-example.png" width="96%" alt="microbiome-metabolome-analysis result: PCA, volcano, PLS-DA, VIP"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-metabolome-analysis")
+import pipeline
+pipeline.run(
+    input_path="metabolites.csv", # samples x metabolites table
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    impute="halfmin",             # missing-value imputation
+    norm="pqn",                   # normalization (probabilistic quotient)
+    scale="pareto",               # scaling before multivariate stats
+    padj_thr=0.05, lfc_thr=1.0,
+)
+```
+
 ## Notas
 
 - El orden es fijo: **filtrado → PQN → log + Pareto → estadística**, todo ciego al grupo (sin fuga de información).

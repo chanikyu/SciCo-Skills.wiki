@@ -40,6 +40,24 @@ recuperado**), **B** tamaños de los contigs, **C** ensamblaje vs referencia (GC
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/genome-example.png" width="96%" alt="genome-analysis result: assembly contiguity, contig sizes, assembly vs reference (matching GC)"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/genome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / contigs FASTA / genome (stage auto-detected)
+    out_dir="results",
+    assembler="spades",           # short-read assembler (long/hybrid also supported)
+    long_reads=None,              # path to long reads to enable hybrid assembly
+    annotator="bakta",            # or "prokka"
+    speciesid="gtdbtk",           # or "fastani"
+    threads=8,
+)
+```
+
 ## ⚠️ Antes de ejecutar — precauciones
 
 - **Las bases de datos son grandes y las proporciona el usuario:** **GTDB-Tk ~100 GB**, Bakta ~30–70 GB, CheckM2

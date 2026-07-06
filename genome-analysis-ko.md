@@ -40,6 +40,24 @@ contigs.fasta ┬─(QUAST + CheckM2)→ assembly QC
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/genome-example.png" width="96%" alt="genome-analysis result: assembly contiguity, contig sizes, assembly vs reference (matching GC)"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/genome-analysis")
+import pipeline
+pipeline.run(
+    input_path="reads/",          # FASTQ dir / contigs FASTA / genome (stage auto-detected)
+    out_dir="results",
+    assembler="spades",           # short-read assembler (long/hybrid also supported)
+    long_reads=None,              # path to long reads to enable hybrid assembly
+    annotator="bakta",            # or "prokka"
+    speciesid="gtdbtk",           # or "fastani"
+    threads=8,
+)
+```
+
 ## ⚠️ 실행 전 주의 사항
 
 - **데이터베이스는 크고 사용자가 제공합니다:** **GTDB-Tk ~100 GB**, Bakta ~30–70 GB, CheckM2

@@ -35,6 +35,22 @@ Pantalla de ejemplo de 12 aislados (datos de demostración simulados) — **A** 
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/amr-profiling-example.png" width="96%" alt="amr-profiling result: resistome heatmap by drug class, virulence and plasmid presence"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/amr-profiling")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    organism=None,                # e.g. "Escherichia"/"Salmonella" for organism-specific AMR calls
+    amrfinder_db=None,            # prebuilt AMRFinderPlus DB path (else tool default)
+    threads=4,
+)
+```
+
 ## ⚠️ Notas
 
 - Un acierto de gen predice el **genotipo, no el fenotipo clínico** — el informe lo indica.

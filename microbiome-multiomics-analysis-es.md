@@ -38,6 +38,28 @@ acoplado taxón–metabolito), **C** concordancia por Procrustes + Mantel. Rende
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-multiomics-example.png" width="96%" alt="microbiome-multiomics-analysis result: PERMANOVA per omic, cross-omic correlation heatmap, Procrustes concordance"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-multiomics-analysis")
+import pipeline
+pipeline.run(
+    omics={                       # one table per omic (samples x features)
+        "microbiome": "genus.csv",
+        "metabolome": "metabolites.csv",
+    },
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    min_overlap=8,                # min shared samples required across omics
+    top_n=200,                    # features kept per omic for integration
+    do_mofa=False,                # True to add MOFA+ latent factors
+    do_plsda=False,               # True to add PLS-DA
+)
+```
+
 ## Notas
 
 - **Las ómicas composicionales se transforman con CLR** antes de la correlación/PERMANOVA (la abundancia relativa

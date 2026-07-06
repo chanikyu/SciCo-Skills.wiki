@@ -36,6 +36,24 @@ clean table + per-feature spectra ─(annotate: matchms spectral match, precurso
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/metabolomics-example.png" width="96%" alt="metabolomics-analysis result: QC RSD, QC-RLSC drift correction, annotation MSI levels"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/metabolomics-analysis")
+import pipeline
+pipeline.run(
+    input_path="feature_table.csv",  # raw dir (feature detection) or feature table (stage auto-detected)
+    metadata="metadata.csv",         # sample_id + group column
+    out_dir="results",
+    platform="lc",                   # "lc" (LC-MS) or "gc" (GC-MS)
+    engine="asari",                  # LC feature-detection engine
+    mode="pos",                      # ionization mode: "pos" or "neg"
+    max_rsd=0.30,                    # drop features with QC RSD above this
+)
+```
+
 ## 说明
 
 - **质控顺序**：空白过滤 → QC-RLSC 漂移校正 → RSD 过滤（先漂移校正，后 RSD）。

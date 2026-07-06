@@ -31,6 +31,22 @@ Tipificación de ejemplo de 12 aislados (datos de demostración simulados) — *
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/strain-typing")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    serotyper=None,               # e.g. "ectyper"/"seqsero2"/"sistr" to add serotyping
+    cgmlst_scheme=None,           # cgMLST scheme name to add core-genome MLST
+    threads=4,
+)
+```
+
 ## ⚠️ Notas
 
 - El serotipado es **específico del organismo** — solo se ejecuta la herramienta correspondiente, y la habilidad dice cuál.

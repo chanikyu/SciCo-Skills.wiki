@@ -37,6 +37,25 @@ abundance → CORE (reused from amplicon-analysis): preprocess → alpha → bet
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/virome-example.png" width="96%" alt="virome-analysis result: CheckV quality tiers, vOTU richness, Jaccard PCoA, differential vOTUs"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/virome-analysis")
+import pipeline
+pipeline.run(
+    input_path="contigs.fasta",   # contigs FASTA / vOTU abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    reads_dir="reads/",           # required at the contigs stage (maps reads for vOTU abundance)
+    min_score=0.7,                # geNomad viral-score cutoff
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+)
+```
+
 ## 참고
 
 - **vOTU는 커버리지 breadth ≥ 75% 이상일 때만 존재하는 것으로 간주합니다**(리드 하나 걸린다고 인정하지 않음).

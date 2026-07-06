@@ -37,6 +37,25 @@ multivariate: PCA → PLS-DA + VIP + CV accuracy + permutation test → heatmap 
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-metabolome-example.png" width="96%" alt="microbiome-metabolome-analysis result: PCA, volcano, PLS-DA, VIP"/>
 </p>
 
+## 直接运行（Python）
+
+技能会替你运行以下代码；你也可以自己运行：
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-metabolome-analysis")
+import pipeline
+pipeline.run(
+    input_path="metabolites.csv", # samples x metabolites table
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    impute="halfmin",             # missing-value imputation
+    norm="pqn",                   # normalization (probabilistic quotient)
+    scale="pareto",               # scaling before multivariate stats
+    padj_thr=0.05, lfc_thr=1.0,
+)
+```
+
 ## 说明
 
 - 顺序固定：**过滤 → PQN → log + Pareto → 统计**，全部对分组无感知（无信息泄漏）。

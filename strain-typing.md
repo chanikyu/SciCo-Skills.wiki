@@ -33,6 +33,22 @@ allelic-distance clustering into outbreak clades. Code-rendered by [scientific-d
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/strain-typing-example.png" width="96%" alt="strain-typing result: MLST allele profiles with ST calls, cgMLST clustering dendrogram"/>
 </p>
 
+## Run it directly (Python)
+
+The skill runs this for you; you can also run it yourself:
+
+```python
+import sys; sys.path.insert(0, "skills/strain-typing")
+import pipeline
+pipeline.run(
+    input_path="assembly.fasta",  # genome/contigs FASTA, or a directory of them
+    out_dir="results",
+    serotyper=None,               # e.g. "ectyper"/"seqsero2"/"sistr" to add serotyping
+    cgmlst_scheme=None,           # cgMLST scheme name to add core-genome MLST
+    threads=4,
+)
+```
+
 ## ⚠️ Notes
 
 - Serotyping is **organism-specific** — only the matching tool is run, and the skill says which.

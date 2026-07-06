@@ -37,6 +37,25 @@ calidad de CheckV + dereplicación (210 genomas → 120 vOTUs), **B** riqueza de
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/virome-example.png" width="96%" alt="virome-analysis result: CheckV quality tiers, vOTU richness, Jaccard PCoA, differential vOTUs"/>
 </p>
 
+## Ejecútalo directamente (Python)
+
+La habilidad ejecuta esto por ti; también puedes ejecutarlo tú mismo:
+
+```python
+import sys; sys.path.insert(0, "skills/virome-analysis")
+import pipeline
+pipeline.run(
+    input_path="contigs.fasta",   # contigs FASTA / vOTU abundance table (stage auto-detected)
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    reads_dir="reads/",           # required at the contigs stage (maps reads for vOTU abundance)
+    min_score=0.7,                # geNomad viral-score cutoff
+    da_method="clr_test",         # differential abundance test
+    metric="braycurtis",          # beta-diversity distance
+)
+```
+
 ## Notas
 
 - **Un vOTU se cuenta como presente solo por encima de una amplitud de cobertura ≥ 75%** (no por una lectura suelta).

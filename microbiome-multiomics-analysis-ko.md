@@ -38,6 +38,28 @@ SciCo 스킬과 동일한 설계이며, 그림은 [scientific-data-viz](scientif
 <img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-multiomics-example.png" width="96%" alt="microbiome-multiomics-analysis result: PERMANOVA per omic, cross-omic correlation heatmap, Procrustes concordance"/>
 </p>
 
+## 직접 실행하기 (Python)
+
+스킬이 이를 대신 실행해 주지만, 직접 실행할 수도 있습니다:
+
+```python
+import sys; sys.path.insert(0, "skills/microbiome-multiomics-analysis")
+import pipeline
+pipeline.run(
+    omics={                       # one table per omic (samples x features)
+        "microbiome": "genus.csv",
+        "metabolome": "metabolites.csv",
+    },
+    metadata="metadata.csv",      # sample_id + group column
+    group_col="group",
+    out_dir="results",
+    min_overlap=8,                # min shared samples required across omics
+    top_n=200,                    # features kept per omic for integration
+    do_mofa=False,                # True to add MOFA+ latent factors
+    do_plsda=False,               # True to add PLS-DA
+)
+```
+
 ## 참고
 
 - **조성적(compositional) 오믹스는 CLR 변환**을 거친 뒤 상관/PERMANOVA에 사용합니다(원시 상대
