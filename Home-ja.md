@@ -72,6 +72,12 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-ja) | バルク **RNA-seq** — FASTQ またはカウント行列 → QC → 定量（`--aligner` で Salmon/kallisto/STAR）→ **発現変動解析（differential expression、pydeseq2）** → エンリッチメント、PCA / ボルケーノ / ヒートマップつき。任意の段階から開始可能。 |
 
+**メタボローム（代謝物）**
+
+| スキル | 機能 |
+|---|---|
+| ⚛️ [metabolomics-analysis](metabolomics-analysis-ja) | メタボロミクスのアップストリーム — raw LC-MS/GC-MS → 特徴量検出（asari/XCMS · eRah/MS-DIAL）→ アライメント → QC（RSD、QC-RLSC ドリフト）→ アノテーション（matchms、MSI レベル）→ アノテーション済み feature table。microbiome-metabolome-analysis へ引き渡す。 |
+
 </details>
 
 <details>

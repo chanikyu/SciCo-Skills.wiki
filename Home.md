@@ -72,6 +72,12 @@ Describe your data in natural language and Claude runs the right skill —
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis) | Bulk **RNA-seq** — FASTQ or count matrix → QC → quantify (Salmon/kallisto/STAR via `--aligner`) → **differential expression (pydeseq2)** → enrichment, with PCA / volcano / heatmap. Enter at any stage. |
 
+**Metabolome (metabolites)**
+
+| Skill | What it does |
+|---|---|
+| ⚛️ [metabolomics-analysis](metabolomics-analysis) | **Metabolomics upstream** — raw LC-MS/GC-MS (mzML/.CDF) → feature detection (asari/XCMS · eRah/MS-DIAL) → alignment → **QC (RSD, QC-RLSC drift)** → **annotation (matchms, MSI levels)** → annotated feature table. Hands off to microbiome-metabolome-analysis. |
+
 </details>
 
 <details>

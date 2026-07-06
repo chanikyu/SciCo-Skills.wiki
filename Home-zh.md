@@ -72,6 +72,12 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-zh) | Bulk **RNA-seq** —— 从 FASTQ 或计数矩阵出发 → 质控 → 定量（通过 `--aligner` 选择 Salmon/kallisto/STAR）→ **差异表达（pydeseq2）** → 富集分析，附带 PCA / 火山图 / 热图。可从任意阶段进入。 |
 
+**代谢组（代谢物）**
+
+| 技能 | 功能 |
+|---|---|
+| ⚛️ [metabolomics-analysis](metabolomics-analysis-zh) | 代谢组学上游 —— 从原始 LC-MS/GC-MS → 特征检测（asari/XCMS · eRah/MS-DIAL）→ 对齐 → 质控（RSD、QC-RLSC 漂移）→ 注释（matchms、MSI 级别）→ 已注释特征表。衔接至 microbiome-metabolome-analysis。 |
+
 </details>
 
 <details>

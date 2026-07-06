@@ -72,6 +72,12 @@
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-ko) | 벌크 **RNA-seq** — FASTQ 또는 카운트 행렬 → QC → 정량(`--aligner`로 Salmon/kallisto/STAR) → **차등 발현(differential expression, pydeseq2)** → 농축 분석(enrichment), PCA / 볼케이노 / 히트맵 포함. 어느 단계에서든 시작 가능. |
 
+**메타볼롬 (대사물질)**
+
+| 스킬 | 하는 일 |
+|---|---|
+| ⚛️ [metabolomics-analysis](metabolomics-analysis-ko) | 메타볼로믹스 업스트림 — 원시 LC-MS/GC-MS → 피처 검출(asari/XCMS · eRah/MS-DIAL) → 정렬 → QC(RSD, QC-RLSC 드리프트) → 주석(matchms, MSI 레벨) → 주석된 피처 테이블. microbiome-metabolome-analysis로 이어짐. |
+
 </details>
 
 <details>

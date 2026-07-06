@@ -72,6 +72,12 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 |---|---|
 | 📈 [transcriptome-analysis](transcriptome-analysis-es) | **RNA-seq** en masa (bulk) — FASTQ o matriz de conteos → QC → cuantificación (Salmon/kallisto/STAR mediante `--aligner`) → **expresión diferencial (pydeseq2)** → enriquecimiento, con PCA / volcano / heatmap. Entra en cualquier etapa. |
 
+**Metaboloma (metabolitos)**
+
+| Habilidad | Qué hace |
+|---|---|
+| ⚛️ [metabolomics-analysis](metabolomics-analysis-es) | Metabolómica upstream — LC-MS/GC-MS crudo → detección de features (asari/XCMS · eRah/MS-DIAL) → alineamiento → QC (RSD, deriva QC-RLSC) → anotación (matchms, niveles MSI) → tabla de features anotada. Pasa el testigo a microbiome-metabolome-analysis. |
+
 </details>
 
 <details>

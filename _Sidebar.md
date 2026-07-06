@@ -31,6 +31,8 @@
   - [🛡️ amr-profiling](amr-profiling)
 - *Transcriptome (RNA)*
   - [📈 transcriptome-analysis](transcriptome-analysis)
+- *Metabolome (metabolites)*
+  - [⚛️ metabolomics-analysis](metabolomics-analysis)
 
 </details>
 
