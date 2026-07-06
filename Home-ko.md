@@ -35,6 +35,7 @@
 | 🧬 [amplicon-analysis](amplicon-analysis-ko) | 16S/ITS 마이크로바이옴 파이프라인 — FASTQ(DADA2) 또는 피처 테이블 → 전처리 → **알파** 및 **베타** 다양성(거리, PCoA, PERMANOVA) → **차등 존재비(differential abundance)** — 저널용 그림 포함. 어느 단계에서든 시작 가능하며, scikit-bio 기반이고 `scientific-data-viz`를 재사용합니다. |
 | 🦠 [shotgun-analysis](shotgun-analysis-ko) | 샷건 메타지노믹스 — QC + 숙주 제거 → **리드 기반** 프로파일링(MetaPhlAn / Kraken2+Bracken, HUMAnN) **또는** **어셈블리 기반** MAG(MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → 다양성 및 **차등 존재비**. amplicon-analysis 코어를 재사용합니다. |
 | 👾 [virome-analysis](virome-analysis-ko) | 메타지놈에서 바이롬 / 파지 분석 — geNomad 바이러스 동정 → CheckV QC → vOTU(95% ANI / 85% AF) → CoverM 존재비(breadth ≥75%) → 다양성 및 차등. amplicon 코어를 재사용하고, shotgun 어셈블리 위에서 동작합니다. |
+| 💊 [resistome-analysis](resistome-analysis-ko) | 메타지놈의 리드로부터 얻는 레지스톰 / 군집 수준 AMR — ARG 검출(RGI/CARD, DeepARG, AMR++) → hAMRonization → 정규화(RPKM + 세포당) → 약물 계열별 집계 → ARG × 샘플 → 다양성 및 차등 분석. amplicon 코어를 재사용합니다(단일 분리균주 대상 amr-profiling과 대비). |
 
 **메타전사체 (RNA)**
 

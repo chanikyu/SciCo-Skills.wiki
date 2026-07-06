@@ -35,6 +35,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 | 🧬 [amplicon-analysis](amplicon-analysis-es) | Pipeline de microbioma 16S/ITS — FASTQ (DADA2) o tabla de características → preprocesamiento → diversidad **alfa** y **beta** (distancia, PCoA, PERMANOVA) → **abundancia diferencial** — con figuras de revista. Entra en cualquier etapa; impulsado por scikit-bio; reutiliza `scientific-data-viz`. |
 | 🦠 [shotgun-analysis](shotgun-analysis-es) | Metagenómica shotgun — QC + eliminación del hospedador → perfilado **basado en lecturas** (MetaPhlAn / Kraken2+Bracken, HUMAnN) **o** MAGs **basados en ensamblaje** (MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → diversidad y **abundancia diferencial**. Reutiliza el núcleo de amplicon-analysis. |
 | 👾 [virome-analysis](virome-analysis-es) | Viroma / fagos a partir de un metagenoma — identificación viral con geNomad → QC con CheckV → vOTUs (95% ANI/85% AF) → abundancia con CoverM (amplitud de cobertura ≥75%) → diversidad y abundancia diferencial. Reutiliza el núcleo de amplicon; se apoya en el ensamblaje de shotgun. |
+| 💊 [resistome-analysis](resistome-analysis-es) | Resistoma / AMR de comunidad a partir de las lecturas de un metagenoma — detección de ARG (RGI/CARD, DeepARG, AMR++) → hAMRonization → normalización (RPKM + por célula) → agregación por clase de fármaco → ARG × muestras → diversidad y diferencial. Reutiliza el núcleo de amplicon (frente a amr-profiling para un único aislado). |
 
 **Metatranscriptoma (ARN)**
 
