@@ -36,6 +36,7 @@
 | 🦠 [shotgun-analysis](shotgun-analysis-ko) | 샷건 메타지노믹스 — QC + 숙주 제거 → **리드 기반** 프로파일링(MetaPhlAn / Kraken2+Bracken, HUMAnN) **또는** **어셈블리 기반** MAG(MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → 다양성 및 **차등 존재비**. amplicon-analysis 코어를 재사용합니다. |
 | 👾 [virome-analysis](virome-analysis-ko) | 메타지놈에서 바이롬 / 파지 분석 — geNomad 바이러스 동정 → CheckV QC → vOTU(95% ANI / 85% AF) → CoverM 존재비(breadth ≥75%) → 다양성 및 차등. amplicon 코어를 재사용하고, shotgun 어셈블리 위에서 동작합니다. |
 | 💊 [resistome-analysis](resistome-analysis-ko) | 메타지놈의 리드로부터 얻는 레지스톰 / 군집 수준 AMR — ARG 검출(RGI/CARD, DeepARG, AMR++) → hAMRonization → 정규화(RPKM + 세포당) → 약물 계열별 집계 → ARG × 샘플 → 다양성 및 차등 분석. amplicon 코어를 재사용합니다(단일 분리균주 대상 amr-profiling과 대비). |
+| 🧭 [strain-tracking](strain-tracking-ko) | 메타지놈 코호트 전반의 균주 추적 — 동일 균주 공유 / 전파 / 지속: 프로파일링(StrainPhlAn 4, inStrain popANI) → 종별 균주 거리 행렬 → 공유 네트워크 + 종단적 지속성. 코호트를 대상으로 합니다(단일 분리균주 대상 strain-typing과 대비). |
 
 **메타전사체 (RNA)**
 

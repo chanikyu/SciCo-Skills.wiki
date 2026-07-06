@@ -36,6 +36,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 | 🦠 [shotgun-analysis](shotgun-analysis-es) | Metagenómica shotgun — QC + eliminación del hospedador → perfilado **basado en lecturas** (MetaPhlAn / Kraken2+Bracken, HUMAnN) **o** MAGs **basados en ensamblaje** (MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → diversidad y **abundancia diferencial**. Reutiliza el núcleo de amplicon-analysis. |
 | 👾 [virome-analysis](virome-analysis-es) | Viroma / fagos a partir de un metagenoma — identificación viral con geNomad → QC con CheckV → vOTUs (95% ANI/85% AF) → abundancia con CoverM (amplitud de cobertura ≥75%) → diversidad y abundancia diferencial. Reutiliza el núcleo de amplicon; se apoya en el ensamblaje de shotgun. |
 | 💊 [resistome-analysis](resistome-analysis-es) | Resistoma / AMR de comunidad a partir de las lecturas de un metagenoma — detección de ARG (RGI/CARD, DeepARG, AMR++) → hAMRonization → normalización (RPKM + por célula) → agregación por clase de fármaco → ARG × muestras → diversidad y diferencial. Reutiliza el núcleo de amplicon (frente a amr-profiling para un único aislado). |
+| 🧭 [strain-tracking](strain-tracking-es) | Seguimiento de cepas a lo largo de una cohorte de metagenomas — compartición / transmisión / persistencia de una misma cepa: perfilado (StrainPhlAn 4, inStrain popANI) → matrices de distancia de cepas por especie → red de compartición + persistencia longitudinal. Para una cohorte (frente a strain-typing para un único aislado). |
 
 **Metatranscriptoma (ARN)**
 

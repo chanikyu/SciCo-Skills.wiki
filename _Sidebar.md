@@ -15,6 +15,7 @@
   - [🦠 shotgun-analysis](shotgun-analysis)
   - [👾 virome-analysis](virome-analysis)
   - [💊 resistome-analysis](resistome-analysis)
+  - [🧭 strain-tracking](strain-tracking)
 - *Metatranscriptome (RNA)*
   - [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
 - *Metabolome*

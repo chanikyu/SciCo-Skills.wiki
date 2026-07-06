@@ -36,6 +36,7 @@ Describe your data in natural language and Claude runs the right skill —
 | 🦠 [shotgun-analysis](shotgun-analysis) | Shotgun metagenomics — QC + host removal → **read-based** profiling (MetaPhlAn / Kraken2+Bracken, HUMAnN) **or** **assembly-based** MAGs (MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool, CheckM2, GTDB-Tk) → diversity & **differential abundance**. Reuses the amplicon-analysis core. |
 | 👾 [virome-analysis](virome-analysis) | **Virome / phages** from a metagenome — geNomad viral identification → CheckV QC → **vOTUs** (95% ANI/85% AF) → CoverM abundance (breadth ≥75%) → diversity & **differential**. Reuses the amplicon core; builds on shotgun assembly. |
 | 💊 [resistome-analysis](resistome-analysis) | **Resistome / community AMR** from a metagenome's reads — ARG detection (RGI/CARD, DeepARG, AMR++) → hAMRonization → normalize (RPKM + per-cell) → drug-class aggregation → ARG × samples → diversity & **differential**. Reuses the amplicon core (vs amr-profiling for a single isolate). |
+| 🧭 [strain-tracking](strain-tracking) | **Strain tracking** across a metagenome cohort — same-strain sharing / transmission / persistence: profiling (StrainPhlAn 4, inStrain popANI) → per-species strain distance matrices → sharing network + longitudinal persistence. For a cohort (vs strain-typing for one isolate). |
 
 **Metatranscriptome (RNA)**
 

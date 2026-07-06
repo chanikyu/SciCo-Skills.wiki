@@ -36,6 +36,7 @@
 | 🦠 [shotgun-analysis](shotgun-analysis-ja) | ショットガンメタゲノミクス — QC＋宿主除去 → **リードベース**プロファイリング（MetaPhlAn / Kraken2+Bracken、HUMAnN）**または** **アセンブリベース**の MAGs（MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool、CheckM2、GTDB-Tk）→ 多様性・**示差的存在量**。amplicon-analysis のコアを再利用。 |
 | 👾 [virome-analysis](virome-analysis-ja) | メタゲノムからの**ウイルス叢**／**ファージ** — geNomad によるウイルス同定 → CheckV QC → **vOTUs**（95% ANI/85% AF）→ CoverM 存在量（breadth ≥75%）→ 多様性・**示差解析**。amplicon のコアを再利用し、shotgun のアセンブリを土台にする。 |
 | 💊 [resistome-analysis](resistome-analysis-ja) | メタゲノムのリードから得る**レジストーム**／群集の **AMR** — ARG 検出（RGI/CARD、DeepARG、AMR++）→ hAMRonization → 正規化（RPKM + per-cell）→ 薬剤クラスへの集約 → ARG × サンプル → 多様性・**示差解析**。amplicon のコアを再利用（単一分離株向けの amr-profiling とは対照的）。 |
+| 🧭 [strain-tracking](strain-tracking-ja) | メタゲノムのコホートにわたる**株トラッキング** — 同一株の**共有／伝播／持続性**: プロファイリング（StrainPhlAn 4、inStrain popANI）→ 菌種ごとの株距離行列 → 共有ネットワーク + 経時的な持続性。コホート向け（単一分離株向けの strain-typing とは対照的）。 |
 
 **メタトランスクリプトーム（RNA）**
 

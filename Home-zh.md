@@ -36,6 +36,7 @@
 | 🦠 [shotgun-analysis](shotgun-analysis-zh) | 鸟枪法宏基因组学 —— 质控 + 去宿主 → **基于读段**的分析（MetaPhlAn / Kraken2+Bracken，HUMAnN）**或****基于组装**的 MAG（MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool、CheckM2、GTDB-Tk）→ 多样性与**差异丰度**。复用 amplicon-analysis 核心。 |
 | 👾 [virome-analysis](virome-analysis-zh) | 从宏基因组中恢复病毒组 / 噬菌体 —— geNomad **病毒鉴定** → CheckV 质控 → **vOTUs**（95% ANI/85% AF）→ CoverM 丰度（广度 ≥75%）→ 多样性与**差异丰度**。复用 amplicon 核心；基于 shotgun 组装。 |
 | 💊 [resistome-analysis](resistome-analysis-zh) | 从宏基因组读长中分析抗性组 / 群落 AMR —— **ARG 检测**（RGI/CARD、DeepARG、AMR++）→ hAMRonization → **归一化**（RPKM + 每细胞）→ 按**药物类别**汇总 → ARG × 样本 → 多样性与**差异分析**。复用 amplicon 核心（与针对单一分离株的 amr-profiling 相对）。 |
+| 🧭 [strain-tracking](strain-tracking-zh) | 在宏基因组队列中追踪菌株 —— 同株**共享 / 传播 / 持留**：分型（StrainPhlAn 4、inStrain popANI）→ 各物种菌株距离矩阵 → 共享网络 + 纵向持留。面向队列（与针对单一分离株的 strain-typing 相对）。 |
 
 **宏转录组（RNA）**
 
