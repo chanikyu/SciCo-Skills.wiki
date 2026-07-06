@@ -16,16 +16,9 @@ Claude 会检测你的输入处于哪个阶段，询问它所需的数据库路�
 
 ## 流程
 
-```
-raw FASTQ ─(fastp QC + host removal[optional, Bowtie2])→ clean reads
-clean reads ┬─ READ track (default): MetaPhlAn | Kraken2+Bracken → species × samples abundance
-            │                        (+ optional HUMAnN → pathway / gene-family abundance)
-            └─ ASSEMBLY track: MEGAHIT|metaSPAdes → map → bin (MetaBAT2 + CONCOCT + SemiBin2
-                               → DAS_Tool consensus) → CheckM2 QC → GTDB-Tk taxonomy → CoverM
-                               → MAG × samples abundance
-abundance table (taxa OR MAGs) → CORE (reused): preprocess → alpha → beta (PCoA, PERMANOVA)
-                               → differential abundance → tables/ images/ script/ logs/ report.md
-```
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/shotgun-workflow.png" width="90%" alt="shotgun-analysis pipeline: QC → read-based / assembly-based tracks → shared community-analysis core → output"/>
+</p>
 
 用 `track="read"`（默认）或 `track="assembly"` 选择路线；用 `profiler="metaphlan"` / `"kraken2"` 选择分析器。入口：FASTQ → 完整流程；丰度表 → 多样性 + 差异；距离矩阵 → PCoA + PERMANOVA；α 表 → 组间检验。
 

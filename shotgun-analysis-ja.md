@@ -23,16 +23,9 @@ Claude は入力がどの段階にあるかを検出し、必要なデータベ�
 
 ## パイプライン
 
-```
-raw FASTQ ─(fastp QC + host removal[optional, Bowtie2])→ clean reads
-clean reads ┬─ READ track (default): MetaPhlAn | Kraken2+Bracken → species × samples abundance
-            │                        (+ optional HUMAnN → pathway / gene-family abundance)
-            └─ ASSEMBLY track: MEGAHIT|metaSPAdes → map → bin (MetaBAT2 + CONCOCT + SemiBin2
-                               → DAS_Tool consensus) → CheckM2 QC → GTDB-Tk taxonomy → CoverM
-                               → MAG × samples abundance
-abundance table (taxa OR MAGs) → CORE (reused): preprocess → alpha → beta (PCoA, PERMANOVA)
-                               → differential abundance → tables/ images/ script/ logs/ report.md
-```
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/shotgun-workflow.png" width="90%" alt="shotgun-analysis pipeline: QC → read-based / assembly-based tracks → shared community-analysis core → output"/>
+</p>
 
 トラックは `track="read"`（デフォルト）または `track="assembly"` で選択。プロファイラは
 `profiler="metaphlan"` / `"kraken2"`。開始点: FASTQ → フルパイプライン。存在量テーブル →

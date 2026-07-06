@@ -23,16 +23,9 @@ tool options from your data, runs each stage (saving logs), and points you to th
 
 ## Pipeline
 
-```
-raw FASTQ ─(fastp QC + host removal[optional, Bowtie2])→ clean reads
-clean reads ┬─ READ track (default): MetaPhlAn | Kraken2+Bracken → species × samples abundance
-            │                        (+ optional HUMAnN → pathway / gene-family abundance)
-            └─ ASSEMBLY track: MEGAHIT|metaSPAdes → map → bin (MetaBAT2 + CONCOCT + SemiBin2
-                               → DAS_Tool consensus) → CheckM2 QC → GTDB-Tk taxonomy → CoverM
-                               → MAG × samples abundance
-abundance table (taxa OR MAGs) → CORE (reused): preprocess → alpha → beta (PCoA, PERMANOVA)
-                               → differential abundance → tables/ images/ script/ logs/ report.md
-```
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/shotgun-workflow.png" width="90%" alt="shotgun-analysis pipeline: QC → read-based / assembly-based tracks → shared community-analysis core → output"/>
+</p>
 
 Pick the track with `track="read"` (default) or `track="assembly"`; the profiler with
 `profiler="metaphlan"` / `"kraken2"`. Entry points: FASTQ → full pipeline; abundance table →

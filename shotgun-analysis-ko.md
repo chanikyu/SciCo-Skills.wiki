@@ -22,16 +22,9 @@ Claude는 입력이 어느 단계에 있는지 감지하고, 필요한 데이터
 
 ## 파이프라인
 
-```
-raw FASTQ ─(fastp QC + host removal[optional, Bowtie2])→ clean reads
-clean reads ┬─ READ track (default): MetaPhlAn | Kraken2+Bracken → species × samples abundance
-            │                        (+ optional HUMAnN → pathway / gene-family abundance)
-            └─ ASSEMBLY track: MEGAHIT|metaSPAdes → map → bin (MetaBAT2 + CONCOCT + SemiBin2
-                               → DAS_Tool consensus) → CheckM2 QC → GTDB-Tk taxonomy → CoverM
-                               → MAG × samples abundance
-abundance table (taxa OR MAGs) → CORE (reused): preprocess → alpha → beta (PCoA, PERMANOVA)
-                               → differential abundance → tables/ images/ script/ logs/ report.md
-```
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/shotgun-workflow.png" width="90%" alt="shotgun-analysis pipeline: QC → read-based / assembly-based tracks → shared community-analysis core → output"/>
+</p>
 
 트랙은 `track="read"`(기본값) 또는 `track="assembly"`로 선택하고, 프로파일러는
 `profiler="metaphlan"` / `"kraken2"`로 선택합니다. 진입점: FASTQ → 전체 파이프라인; 존재비 테이블 →
