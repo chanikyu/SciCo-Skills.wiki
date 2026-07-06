@@ -34,6 +34,7 @@
 |---|---|
 | 🧬 [amplicon-analysis](amplicon-analysis-zh) | 16S/ITS 微生物组流程 —— 从 FASTQ（DADA2）或特征表出发 → 预处理 → **α** 与 **β** 多样性（距离、PCoA、PERMANOVA）→ **差异丰度** —— 附带期刊级图表。可从任意阶段进入；基于 scikit-bio；复用 `scientific-data-viz`。 |
 | 🦠 [shotgun-analysis](shotgun-analysis-zh) | 鸟枪法宏基因组学 —— 质控 + 去宿主 → **基于读段**的分析（MetaPhlAn / Kraken2+Bracken，HUMAnN）**或****基于组装**的 MAG（MEGAHIT → MetaBAT2 + CONCOCT + SemiBin2 → DAS_Tool、CheckM2、GTDB-Tk）→ 多样性与**差异丰度**。复用 amplicon-analysis 核心。 |
+| 👾 [virome-analysis](virome-analysis-zh) | 从宏基因组中恢复病毒组 / 噬菌体 —— geNomad **病毒鉴定** → CheckV 质控 → **vOTUs**（95% ANI/85% AF）→ CoverM 丰度（广度 ≥75%）→ 多样性与**差异丰度**。复用 amplicon 核心；基于 shotgun 组装。 |
 
 **宏转录组（RNA）**
 

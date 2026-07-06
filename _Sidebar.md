@@ -13,6 +13,7 @@
 - *Metagenome (DNA)*
   - [🧬 amplicon-analysis](amplicon-analysis)
   - [🦠 shotgun-analysis](shotgun-analysis)
+  - [👾 virome-analysis](virome-analysis)
 - *Metatranscriptome (RNA)*
   - [🧪 metatranscriptome-analysis](metatranscriptome-analysis)
 - *Metabolome*
