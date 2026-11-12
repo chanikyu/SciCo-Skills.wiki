@@ -89,7 +89,7 @@
 | スキル | 機能 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-ja) | 実データから作る出版品質のジャーナル図 — コードで描画するため全ての値が正確。20 種のパレット、凡例は外側配置、オプションの統計（t / ANOVA / Mann–Whitney / Kruskal / 相関 / log-rank / **PERMANOVA**）、構造化された `images/` + `script/` 出力。 |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz-ja) | BioRender スタイルの**概念図の画像プロンプト**（ワークフロー / メカニズム / 比較）。オプションで Google **Nano Banana**（Gemini 画像 API）による直接描画にも対応。 |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz-ja) | BioRender スタイルの高品質な **コンセプト図**（ワークフロー / メカニズム / 比較）を [VectorCraft](https://getartcraft.com/apps/vectorcraft) デスクトップアプリ（**インストール必須**）で**直接描画**し、**PDF・SVG・PNG** の 3 ファイルで納品。テキストラベルは正確です。 |
 
 </details>
 

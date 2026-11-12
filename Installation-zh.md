@@ -28,12 +28,8 @@ uv venv --python 3.12 venv
 uv pip install --python venv/bin/python -r skills/amplicon-analysis/requirements.txt
 ```
 
-## 3. （可选）Nano Banana 渲染
+## 3. VectorCraft（scientific-workflow-viz 必需）
 
-`scientific-workflow-viz` 可以通过 Google 的 **Nano Banana**（Gemini 图像 API）将提示词渲染为图像。请在 [Google AI Studio](https://aistudio.google.com/apikey) 获取密钥，并通过环境变量提供 —— **切勿将其提交到代码库**：
-
-```bash
-export GEMINI_API_KEY="your-key"
-```
+`scientific-workflow-viz` 在 **VectorCraft** 桌面应用中直接绘图，并导出为 PDF、SVG 和 PNG。使用该技能前，请先从 <https://getartcraft.com/apps/vectorcraft> 安装 —— 无需 API 密钥。
 
 详情见 [scientific-workflow-viz](scientific-workflow-viz-zh)。

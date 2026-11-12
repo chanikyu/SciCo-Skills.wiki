@@ -2,30 +2,31 @@
 
 🌐 **English** · [한국어](scientific-workflow-viz-ko) · [日本語](scientific-workflow-viz-ja) · [中文](scientific-workflow-viz-zh) · [Español](scientific-workflow-viz-es)
 
-Produce a **ready-to-paste image prompt** for a high-quality, **BioRender-style** scientific
-figure — a workflow, pipeline, mechanism, comparison, timeline, or multi-panel infographic.
-The primary output is a TEXT PROMPT (paste into FigureLabs / BioRender AI / any AI image
-tool); **optionally**, render it straight to an image with Google **Nano Banana** (Gemini image API).
+Draw a high-quality, **BioRender-style** scientific illustration — a workflow, pipeline, mechanism,
+comparison, timeline, or multi-panel infographic — **directly in the VectorCraft desktop app**.
+You get **three files: PDF, SVG and PNG**, with real text labels (nothing to re-type afterwards).
+
+> **Requires [VectorCraft](https://getartcraft.com/apps/vectorcraft)** — an open-source desktop
+> vector editor ([source](https://github.com/storytold/vectorcraft)). Install it first; if it is
+> missing, the skill stops and asks you to install it.
 
 > The *concept-figure* sibling of [scientific-data-viz](scientific-data-viz): use this for
 > schematics/diagrams (no data behind them); use `scientific-data-viz` to plot real data.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/scientific-workflow-viz-example.png" width="92%" alt="Example figure produced from a scientific-workflow-viz prompt — a BioRender-style scientific workflow infographic"/>
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/scientific-workflow-viz-example.png" width="92%" alt="Example figure drawn in VectorCraft by scientific-workflow-viz — a four-stage shotgun-metagenomics workflow"/>
 </p>
 
-<p align="center"><sub>Example output — a figure rendered from a scientific-workflow-viz prompt.</sub></p>
+<p align="center"><sub>Example output — the shotgun-analysis pipeline, drawn in VectorCraft by this skill.</sub></p>
 
 ## 🤖 Use it in Claude
 
-**Describe the method or process** you want to visualize — Claude writes the ready-to-paste
-image prompt (and can render it if you provide a Nano Banana key). For example, just say:
+**Describe the method or process** you want to visualize — Claude designs the figure, draws it
+in VectorCraft, and hands you the PDF, SVG and PNG. For example, just say:
 
 > *"Make a BioRender-style workflow figure for this pipeline."*
->
-> *"...and render it with Nano Banana"* (after you set `GEMINI_API_KEY`)
 
-The steps below are the method Claude follows to write that prompt.
+The steps below are the method Claude follows.
 
 ## The 5-step process
 
@@ -34,23 +35,25 @@ The steps below are the method Claude follows to write that prompt.
    cycle/loop · mechanism/network · hybrid (panel count follows the content — never forced to 3).
 3. **Set the components** — the concrete blocks and how they connect.
 4. **Choose the illustrations** — icons / mini-diagrams grounded in the real method.
-5. **Write the prompt** — assembled in the house style, in a plain code block.
+5. **Draw it in VectorCraft** — build it in the app, export, look at the render, fix what is
+   wrong, and deliver **PDF + SVG + PNG**.
 
 **House style:** flat scientific icons, white background, dark-grey text, soft color-coded
 sections with rounded borders / colored header bars, clear arrows, default 16:9.
 
-## Optional: render with Google Nano Banana
+**Illustration quality:** stage tabs and saturated header bands, outlined two-tone icons, tool
+names in chips, large bold type, panels filled with content — measured against the workflow
+figures on this wiki.
 
-With a **Google Gemini API key**, render the prompt directly (stdlib-only helper, no install):
+**Arrows:** one thin dark-grey arrow style, one global reading direction, strictly horizontal
+or vertical, each box drawn exactly once.
 
-```bash
-export GEMINI_API_KEY="your-key"        # from https://aistudio.google.com/apikey — never commit it
-python nano_banana.py --prompt-file prompt.txt --out figure.png --aspect 16:9
-```
+## Requirement: VectorCraft
 
-Options: `--model` (default `gemini-2.5-flash-image`), `--aspect`, `--api-key`. The key is
-read from `GEMINI_API_KEY` / `GOOGLE_API_KEY` and never stored or printed. AI-generated
-images still garble text — **re-type labels/equations in PowerPoint** for a final figure.
+1. Install the desktop app from **<https://getartcraft.com/apps/vectorcraft>**.
+2. That is all — Claude starts its own VectorCraft window through the app's local control
+   server and sends drawing commands with the bundled `vectorcraft_control.py`
+   (standard library only, no install). It never attaches to a VectorCraft you already have open.
 
 ---
 

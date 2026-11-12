@@ -2,55 +2,57 @@
 
 [English](scientific-workflow-viz) · [한국어](scientific-workflow-viz-ko) · 🌐 **日本語** · [中文](scientific-workflow-viz-zh) · [Español](scientific-workflow-viz-es)
 
-高品質な **BioRender スタイル**の科学図 — ワークフロー、パイプライン、メカニズム、比較、
-タイムライン、マルチパネルインフォグラフィック — のための、**そのまま貼り付けられる画像プロンプト**を
-生成します。主な出力は TEXT プロンプト（FigureLabs / BioRender AI / 任意の AI 画像ツールに貼り付け）で、
-**オプションで**、Google **Nano Banana**（Gemini 画像 API）でそのまま画像に描画することもできます。
+高品質な **BioRender スタイル** の科学イラスト — ワークフロー、パイプライン、メカニズム、比較、
+タイムライン、マルチパネルのインフォグラフィック — を **VectorCraft デスクトップアプリで直接描画**します。
+成果物は **PDF・SVG・PNG の 3 ファイル**で、ラベルは本物のテキストなので後から打ち直す必要はありません。
 
-> [scientific-data-viz](scientific-data-viz-ja) の*概念図*版の姉妹スキル: 図式/ダイアグラム
-> （背後にデータが無いもの）にはこちらを、実データのプロットには `scientific-data-viz` を使います。
+> **[VectorCraft](https://getartcraft.com/apps/vectorcraft) が必要です** — オープンソースのデスクトップ
+> ベクターエディタです（[ソース](https://github.com/storytold/vectorcraft)）。先にインストールしてください。
+> 見つからない場合、スキルは停止してインストールを求めます。
+
+> [scientific-data-viz](scientific-data-viz-ja) の*コンセプト図*版の姉妹スキル: データを伴わない
+> 模式図/ダイアグラムにはこちらを、実データのプロットには `scientific-data-viz` を使ってください。
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/scientific-workflow-viz-example.png" width="92%" alt="Example figure produced from a scientific-workflow-viz prompt — a BioRender-style scientific workflow infographic"/>
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/scientific-workflow-viz-example.png" width="92%" alt="Example figure drawn in VectorCraft by scientific-workflow-viz — a four-stage shotgun-metagenomics workflow"/>
 </p>
 
-<p align="center"><sub>出力例 — scientific-workflow-viz のプロンプトから描画された図。</sub></p>
+<p align="center"><sub>出力例 — shotgun-analysis パイプラインを、このスキルが VectorCraft で描いた図。</sub></p>
 
-## 🤖 Claude での使い方
+## 🤖 Claude で使う
 
-**可視化したい手法やプロセスを説明するだけ** — Claude がそのまま貼り付けられる画像プロンプトを
-書きます（Nano Banana のキーを提供すれば描画も可能）。例えば、こう言うだけです:
+**可視化したい手法やプロセスを説明すると** — Claude が図を設計して VectorCraft で描き、
+PDF・SVG・PNG を渡します。たとえば、こう言うだけです:
 
 > *"このパイプラインの BioRender スタイルのワークフロー図を作って。"*
->
-> *"...そして Nano Banana で描画して"*（`GEMINI_API_KEY` を設定した後）
 
-以下のステップは、Claude がそのプロンプトを書くために従う手順です。
+以下のステップは Claude が従う手順です。
 
 ## 5 ステップのプロセス
 
-1. **内容を分析** — 主要なエンティティ、ステップ/関係、単一の主要メッセージ。
-2. **デザインを決定** — 線形パイプライン · マルチパネル · 比較 · 積層レベル ·
-   サイクル/ループ · メカニズム/ネットワーク · ハイブリッド（パネル数は内容に従い、決して 3 に強制しない）。
-3. **コンポーネントを設定** — 具体的なブロックとその接続方法。
-4. **イラストを選択** — 実際の手法に根ざしたアイコン / ミニダイアグラム。
-5. **プロンプトを書く** — ハウススタイルで組み立て、プレーンなコードブロックに。
+1. **内容を分析** — 主要な要素、ステップ/関係、ひとつの主要メッセージ。
+2. **デザインを決定** — 線形パイプライン · マルチパネル · 比較 · 階層の積み重ね ·
+   サイクル/ループ · メカニズム/ネットワーク · ハイブリッド（パネル数は内容に従い、3 枚に固定しない）。
+3. **構成要素を設定** — 具体的なブロックとそのつながり方。
+4. **イラストを選択** — 実際の手法に基づくアイコン / ミニ図。
+5. **VectorCraft で描画** — アプリで描き、書き出して目で確認し、問題を直してから
+   **PDF + SVG + PNG** を納品。
 
-**ハウススタイル:** フラットな科学アイコン、白背景、濃いグレーのテキスト、丸みのある枠 /
-色付きヘッダーバーで色分けされた柔らかいセクション、明瞭な矢印、デフォルト 16:9。
+**ハウススタイル:** フラットな科学アイコン、白背景、濃いグレーの文字、角丸の枠 / 色付き
+ヘッダーバーのあるやわらかい色分けセクション、明確な矢印、既定は 16:9。
 
-## オプション: Google Nano Banana で描画
+**イラストの品質:** ステージのタブと濃いヘッダー帯、輪郭と 2 トーンを持つアイコン、チップに入れたツール名、
+大きく太い文字、中身の詰まったパネル — この Wiki のワークフロー図を基準にします。
 
-**Google Gemini API キー**があれば、プロンプトを直接描画できます（標準ライブラリのみのヘルパー、インストール不要）:
+**矢印:** 細い濃いグレーの矢印 1 種類、全体でひとつの向き、水平または垂直のみ、
+各ボックスは 1 回だけ描く。
 
-```bash
-export GEMINI_API_KEY="your-key"        # from https://aistudio.google.com/apikey — never commit it
-python nano_banana.py --prompt-file prompt.txt --out figure.png --aspect 16:9
-```
+## 必須: VectorCraft
 
-オプション: `--model`（デフォルト `gemini-2.5-flash-image`）、`--aspect`、`--api-key`。キーは
-`GEMINI_API_KEY` / `GOOGLE_API_KEY` から読み込まれ、保存も表示もされません。AI 生成
-画像はテキストが崩れるため — 最終図では **PowerPoint でラベル/数式を打ち直してください**。
+1. **<https://getartcraft.com/apps/vectorcraft>** からデスクトップアプリをインストールします。
+2. それだけです — Claude がアプリのローカル制御サーバーで専用の VectorCraft ウィンドウを起動し、
+   同梱の `vectorcraft_control.py`（標準ライブラリのみ、インストール不要）で描画コマンドを送ります。
+   すでに開いている VectorCraft には接続しません。
 
 ---
 

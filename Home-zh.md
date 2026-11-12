@@ -89,7 +89,7 @@
 | 技能 | 功能 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-zh) | 从真实数据生成出版级期刊图表 —— 由代码渲染，每个数值都精确无误。20 种配色方案、图例置于图外、可选统计检验（t / ANOVA / Mann–Whitney / Kruskal / 相关性 / log-rank / **PERMANOVA**）、结构化的 `images/` + `script/` 输出。 |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz-zh) | BioRender 风格的**概念图像提示词**（工作流 / 机制 / 对比），可选通过 Google **Nano Banana**（Gemini 图像 API）直接渲染。 |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz-zh) | 高质量的 BioRender 风格**概念图**（工作流 / 机制 / 对比），在 [VectorCraft](https://getartcraft.com/apps/vectorcraft) 桌面应用（**必须安装**）中**直接绘制**，并以 **PDF + SVG + PNG** 三个文件交付，文字标签准确。 |
 
 </details>
 

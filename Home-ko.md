@@ -89,7 +89,7 @@
 | 스킬 | 하는 일 |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-ko) | 실제 데이터로부터 출판 품질의 저널 그림 생성 — 코드로 렌더링되어 모든 수치가 정확합니다. 20가지 팔레트, 범례 바깥 배치, 선택적 통계(t / ANOVA / Mann–Whitney / Kruskal / 상관 / 로그순위(log-rank) / **PERMANOVA**), 구조화된 `images/` + `script/` 출력. |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz-ko) | BioRender 스타일의 **개념 그림 이미지 프롬프트**(워크플로우 / 메커니즘 / 비교), 선택적으로 Google **Nano Banana**(Gemini image API)를 통한 직접 렌더링 지원. |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz-ko) | BioRender 스타일의 고품질 **개념도**(워크플로우 / 메커니즘 / 비교)를 [VectorCraft](https://getartcraft.com/apps/vectorcraft) 데스크톱 앱(**설치 필수**)으로 **직접 그려** **PDF · SVG · PNG** 세 파일로 제공 — 글자 라벨이 정확함. |
 
 </details>
 

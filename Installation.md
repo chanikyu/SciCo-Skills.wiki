@@ -29,14 +29,10 @@ uv venv --python 3.12 venv
 uv pip install --python venv/bin/python -r skills/amplicon-analysis/requirements.txt
 ```
 
-## 3. (Optional) Nano Banana rendering
+## 3. VectorCraft (required for scientific-workflow-viz)
 
-`scientific-workflow-viz` can render a prompt to an image with Google's **Nano Banana**
-(Gemini image API). Get a key at [Google AI Studio](https://aistudio.google.com/apikey) and
-provide it via an environment variable — **never commit it**:
-
-```bash
-export GEMINI_API_KEY="your-key"
-```
+`scientific-workflow-viz` draws its figures in the **VectorCraft** desktop app and exports them as
+PDF, SVG and PNG. Install it from <https://getartcraft.com/apps/vectorcraft> before using the
+skill — no API key is needed.
 
 See [scientific-workflow-viz](scientific-workflow-viz) for details.

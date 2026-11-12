@@ -89,7 +89,7 @@ Describe your data in natural language and Claude runs the right skill —
 | Skill | What it does |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz) | Publication-quality journal figures from real data — code-rendered so every value is exact. 20 palettes, legends outside, optional statistics (t / ANOVA / Mann–Whitney / Kruskal / correlation / log-rank / **PERMANOVA**), structured `images/` + `script/` output. |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz) | BioRender-style **concept-figure image prompts** (workflow / mechanism / comparison), with optional direct rendering via Google **Nano Banana** (Gemini image API). |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz) | High-quality, BioRender-style **concept figures** (workflow / mechanism / comparison) **drawn in the [VectorCraft](https://getartcraft.com/apps/vectorcraft) desktop app** (**required**) and delivered as **PDF + SVG + PNG**, with real text labels. |
 
 </details>
 

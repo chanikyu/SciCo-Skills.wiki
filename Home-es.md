@@ -89,7 +89,7 @@ resultados científicos **renderizados por código, exactos y honestos** (divers
 | Habilidad | Qué hace |
 |---|---|
 | 📊 [scientific-data-viz](scientific-data-viz-es) | Figuras de revista con calidad de publicación a partir de datos reales — renderizadas por código para que cada valor sea exacto. 20 paletas, leyendas fuera del gráfico, estadísticas opcionales (t / ANOVA / Mann–Whitney / Kruskal / correlación / log-rank / **PERMANOVA**), salida estructurada `images/` + `script/`. |
-| 🧫 [scientific-workflow-viz](scientific-workflow-viz-es) | **Prompts de imagen para figuras conceptuales** estilo BioRender (flujo de trabajo / mecanismo / comparación), con renderizado directo opcional mediante Google **Nano Banana** (API de imágenes de Gemini). |
+| 🧫 [scientific-workflow-viz](scientific-workflow-viz-es) | **Figuras conceptuales** de alta calidad estilo BioRender (flujo de trabajo / mecanismo / comparación), **dibujadas en la aplicación de escritorio [VectorCraft](https://getartcraft.com/apps/vectorcraft)** (**obligatoria**) y entregadas en **PDF + SVG + PNG**, con etiquetas de texto reales. |
 
 </details>
 
