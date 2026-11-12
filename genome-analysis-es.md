@@ -18,6 +18,10 @@ y te indica dónde están las salidas. Por ejemplo:
 
 ## Pipeline
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/genome-workflow.png" width="92%" alt="genome-analysis pipeline: FASTQ → read QC → assembly → assembly QC, annotation and species identification → output"/>
+</p>
+
 ```
 raw FASTQ ─(fastp QC)→ trimmed ─(assembler)→ contigs.fasta
   assembler — Illumina: SPAdes / Unicycler / Shovill / SKESA · long: Flye / Canu / Raven · hybrid: Unicycler(+long)

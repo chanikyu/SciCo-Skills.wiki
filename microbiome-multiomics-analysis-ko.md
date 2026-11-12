@@ -18,6 +18,10 @@ SciCo 스킬과 동일한 설계이며, 그림은 [scientific-data-viz](scientif
 
 ## 파이프라인
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-multiomics-workflow.png" width="92%" alt="microbiome-multiomics-analysis pipeline: paired omic tables → align + transform → per-omic footprint, cross-omic correlation, concordance → output"/>
+</p>
+
 ```
 {omic tables} + metadata ─(align samples; report drops)→ per omic ─(CLR [compositional] · log+scale [metabolome])→
  per omic ── PERMANOVA (Aitchison) + dispersion check → condition footprint (R², p) per layer

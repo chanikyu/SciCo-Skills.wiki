@@ -17,6 +17,10 @@
 
 ## パイプライン
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-multiomics-workflow.png" width="92%" alt="microbiome-multiomics-analysis pipeline: paired omic tables → align + transform → per-omic footprint, cross-omic correlation, concordance → output"/>
+</p>
+
 ```
 {omic tables} + metadata ─(align samples; report drops)→ per omic ─(CLR [compositional] · log+scale [metabolome])→
  per omic ── PERMANOVA (Aitchison) + dispersion check → condition footprint (R², p) per layer

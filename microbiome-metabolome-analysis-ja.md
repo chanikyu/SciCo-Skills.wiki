@@ -16,6 +16,10 @@
 
 ## パイプライン
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/chanikyu/SciCo-Skills/main/assets/microbiome-metabolome-workflow.png" width="92%" alt="microbiome-metabolome-analysis pipeline: annotated feature table → clean → normalize, transform, scale → univariate + multivariate statistics → output"/>
+</p>
+
 ```
 annotated table ─(clean: drop >50% missing → half-min impute → prevalence/variance filter, group-blind)→
    ─(normalize: PQN)→ ─(transform: log)→ ─(scale: Pareto)→
